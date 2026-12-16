@@ -1,0 +1,235 @@
+<html>
+<head>
+<style type="text/css">
+body {color:black;}
+
+a:link {color:#886666;text-decoration:none;}    /* unvisited link */
+a:visited {color:#aa8888;text-decoration:none;} /* visited link */
+a:hover {color:#ff3333;text-decoration:none;}   /* mouse over link */
+a:active {color:#ff0000;text-decoration:none;}  /* selected link */
+
+a.box:link,a.box:visited
+{
+display:block;
+font-weight:bold;
+color:#FFFFFF;
+background-color:#ccccaa;
+width:120px;
+text-align:left;
+text-decoration:none;
+}
+a.box:hover,a.box:active{background-color:#aaaa11;}
+
+td{background-color:#eeeedd;color:black;vertical-align:top}
+td.menu{background-color:#ccccaa;color:white;}
+th{background-color:#ccccaa;color:black;text-align:left;}
+</style>
+
+<meta name="description" content="MBOSS colour database." />
+<meta name="author" content="ohainaut@eso.org" />
+<meta name="page-topic" content="Astronomy" />
+<meta name="keywords" content="TNO, Transneptunian Objects, KBO, Kuiber Belt, Comets, Centaurs, Plutinos, photometry, colours, spectral gradient, statistics, Olivier Hainaut, Hermann Boehnhardt, Silvia Protopapa"/>
+<title>MBOSS-2</title>
+</head>
+
+
+<body bgcolor="#000000">
+<font face="ARIAL">
+
+<center>
+<table width=960 border=0 cellpadding=0 cellspacing=0>
+<tr><td background="banner.jpg" align="right" ><font color="white">
+<h1>Minor Bodies in the Outer Solar System: </h1>
+<h2>Magnitudes and Colours</h2>
+O.R. Hainaut, ESO, H. Boehnhardt, MPS, and S. Protopapa, UMd
+<tr><td><!--- main page--->
+
+<table width=100% border=0 cellpadding=10 cellspacing=0>
+<tr>
+<!---===== MENU ====--->
+<td class="menu" width="120"  valign="top"><!--- This is the menu--->
+<a class="box" href="index.html">MBOSS Home</a>
+<a class="box"  href="mbossTables.html">Tables</a>
+<a class="box"  href="mbossPlots.html">Plots</a>
+<a class="box"  href="mbossCredits.html">Credits</a>
+
+
+</td>
+<!---===== MAIN ====--->
+<td bgcolor="#eeeedd"><!--- This is the main text --->
+<!---......................................................................--->
+
+<h2>Database Tables</h2>
+
+
+
+<table cellspacing=10 >
+<tr>
+<tr>
+    <th><b>MBOSS colour database</b>: colour, absolute magnitude, spectral gradient, dynamical class for each object. 
+<th><a href="mbossData.txt">mbossData</a> (ASCII)
+
+<tr><td colspan=2>
+
+<p>The mbossData.txt file is formatted with fixed length columns. "#"
+denotes a comment line. The columns are:
+
+<ul>
+<li><b>Object:</b> name of the object.  1998WW31+B, +C refer to the
+satellites; Warning: measurements reported for the main body (eg
+1998WW31) are likely to include measurements of the object together
+with its satellite(s).
+
+<li><b>Class:</b> dynamic class of the object, using a classification derived from that of Gladman et al, published in SSBN. See the MBOSS-2 paper for details.
+<ul compact>
+ <b>LPComet:</b> Long Period Comet
+- <b>SPComet:</b> Short Period Comet
+- <b>Detachd:</b> Detached Disk object
+- <b>Scatter:</b> Scattered Disk object
+- <b>Class-c:</b> Cold Classical Disk object
+- <b>Class-h:</b> Hot Classical Disk object
+- <b>Res-3:2:</b> Resonant object on the 3:2 resonance, Plutino
+- <b>Reson.: </b> Resonant object on another resonance.
+- <b>JTrojan:</b> Jupiter Trojan
+- <b>Centaur:</b> Centaur
+</ul>
+
+
+<li><b>Epo:</b> Number of independent epochs available.
+<li><b>M11:</b> Absolute R magnitude (not V), normalized to r = Delta = 1 AU, with no attempt to correct any phase effect.
+<li><b>Grt:</b> Spectral gradient, in %/100nm, spectrum normalized to 1 at V.
+<li><b>B-V, etc:</b> colours. Other filter combinations are available upon request.
+</ul>
+
+The values listed in the various columns are <tt>x/sigma/disp</tt>,
+defined as follow:
+
+<ul>
+<li><tt>x</tt> is the weighted average of all the available measurements,
+obtained as    
+<table width=100%>
+<tr><td><img src="form-1.gif"><td valign="bottom" align="right">[1]
+</table>
+where  <tt>x_i</tt> and <tt>sigma_i</tt> are the measurements and
+error bars published by the individual authors. 
+
+<li><tt>sigma</tt> refers to the total error on the average, obtained as
+<table width=100%>
+<tr><td><img src="form-2.gif"><td align="right" valign="middle">[2]
+</table>
+where <tt>x</tt> is the average obtained in [1]. The first term of the
+square root refers to the combination of the error bars on the
+individual measurements, and the second to the dispersion of the
+measurements.
+
+<li><tt>disp</tt> refers to the dispersion of the measurements,
+  obtained as
+<table width=100%>
+<tr><td><img src="form-3.gif"><td align="right" valign="middle">[3]
+</table>
+i.e. is the second term of [2]. The <tt>disp</tt> of Grt is an
+exception; refer to Hainaut and Delsanti 2002.
+</ul>
+
+
+
+
+<tr><th>Average colours for each physico-dynamical class.
+<th><a href="mbossClasses.txt">mbossClasses</a> (ASCII)
+
+<tr><td colspan=2>
+For each colour and each class, 3 values are listed:
+The number of objects used in the average; the average value, and the
+dispersion.  M11 refers to the absolute R magnitude; Grt to the
+gradient of the reflectivity spectrum, in %/100nm.
+
+
+<tr><th>References for each object
+<th>
+<a href="mbossRef.html">mbossRef</a> (HTML)<br>
+<a href="mbossRef.txt">mbossRef</a> (ASCII)<br>
+
+<tr><td colspan=2>
+The HTML version comes with links to the papers. 
+In both files, "Counts" refers to the number of measurements included
+in the database for that object. 
+
+<tr>
+<th>Bibliography
+<th><a href="mbossRef.bib.html">mbossBib</a> (BitTeX)
+
+<tr><td colspan=2>
+Full list of papers from which photometric measurements were used.
+In most cases, a link to the corresponding ADS page is
+included. The list uses the A&A mnemonics.
+
+</table>
+
+
+
+
+<hr>
+<!---......................................................................--->
+<!---===== FOOTER  ====--->
+
+</td>
+</tr>
+
+<tr>
+<td class="menu" align="center"><a rel="license" href="http://creativecommons.org/licenses/by/3.0/">
+<img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by/3.0/88x31.png"></a>
+
+<td>
+<b>Copyright:</b> You may use the content of these pages, including in
+publications of any type, provided you make reference to the original
+paper  
+<br><i>Hainaut, Boehnhardt & Protopapa (2012) A&A 546, A115</i>
+[<a href="http://adsabs.harvard.edu/abs/2012A%26A...546A.115H">ADS</a>
+| <a href="hainaut2012.bib">BibTeX</a> 
+| <a href="http://dx.doi.org/10.1051/0004-6361/201219566">DOI</a> 
+| <a href="http://arxiv.org/abs/1209.1896">arXiv</a>
+| <a href="xxx">ADS</a>
+] 
+and/or point to the online version at http://ohainaut.github.io/MBOSS ,
+following the  <a rel="license" href="http://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported License</a>.
+
+<tr><td class="menu">
+
+<td>
+[ 
+<a href="mailto:ohainaut@eso.org">Feedback</a>
+|
+<a href="http://ohainaut.github.io">O.R. Hainaut</a>
+|
+<a href="XXX">H. Boehnhardt</a>
+|
+<a href="XXX">S. Protopapa</a>
+|
+<a href="http://www.eso.org">ESO</a>
+]
+
+  
+  
+
+</table>
+</table>
+</table>
+
+<!---- Google Analytics ---->
+
+
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-15416982-1");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+
+
+
+</body>
+</html>

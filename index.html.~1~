@@ -1,0 +1,251 @@
+<html>
+<head>
+<style type="text/css">
+body {color:black;}
+
+a:link {color:#886666;text-decoration:none;}    /* unvisited link */
+a:visited {color:#aa8888;text-decoration:none;} /* visited link */
+a:hover {color:#ff3333;text-decoration:none;}   /* mouse over link */
+a:active {color:#ff0000;text-decoration:none;}  /* selected link */
+
+a.box:link,a.box:visited
+{
+display:block;
+font-weight:bold;
+color:#FFFFFF;
+background-color:#ccccaa;
+width:120px;
+text-align:left;
+text-decoration:none;
+}
+a.box:hover,a.box:active{background-color:#aaaa11;}
+
+td{background-color:#eeeedd;color:black;vertical-align:top}
+td.menu{background-color:#ccccaa;color:white;}
+th{background-color:#ccccaa;color:black;text-align:left;}
+</style>
+
+<meta name="description" content="MBOSS colour database." />
+<meta name="author" content="ohainaut@eso.org" />
+<meta name="page-topic" content="Astronomy" />
+<meta name="keywords" content="TNO, Transneptunian Objects, KBO, Kuiber Belt, Comets, Centaurs, Plutinos, photometry, colours, spectral gradient, statistics, Olivier Hainaut, Hermann Boehnhardt, Silvia Protopapa"/>
+<title>MBOSS-2</title>
+</head>
+
+
+<body bgcolor="#000000">
+<font face="ARIAL">
+
+<center>
+<table width=960 border=0 cellpadding=0 cellspacing=0>
+<tr><td background="banner.jpg" align="right" ><font color="white">
+<h1>Minor Bodies in the Outer Solar System: </h1>
+<h2>Magnitudes and Colours</h2>
+O.R. Hainaut, ESO, H. Boehnhardt, MPS, and S. Protopapa, UMd
+<tr><td><!--- main page--->
+
+<table width=100% border=0 cellpadding=10 cellspacing=0>
+<tr>
+<!---===== MENU ====--->
+<td class="menu" width="120"  valign="top"><!--- This is the menu--->
+<a class="box" href="index.html">MBOSS Home</a>
+<a class="box"  href="mbossTables.html">Tables</a>
+<a class="box"  href="mbossPlots.html">Plots</a>
+<a class="box"  href="mbossCredits.html">Credits</a>
+
+
+</td>
+<!---===== MAIN ====--->
+<td bgcolor="#eeeedd"><!--- This is the main text --->
+<!---......................................................................--->
+<!--- NEWS --->
+<center><table width=80% border=0>
+<tr><th>
+<h2>News</h2>
+2020-Apr-09: new release with 30 additional papers included.
+</table>
+</center>
+
+<!---......................................................................--->
+
+<hr>
+
+<p>These pages contains photometric information on Minor Bodies in the
+outer Solar System, i.e. comets, transneptunian objects, centaurs and
+trojans.  Satellites of MBOSSes are included, but not the giant planets'.
+
+<p>The methods used are described in detail in the companion paper,
+Hainaut, Boehnhardt & Protopapa (2012), which is an update of the
+  original paper on this topic, by Hainaut & Delsanti (2003).
+
+<center>
+<table>
+<tr><th colspan=2>MBOSS-2: reference paper
+<tr><td>
+O.R. Hainaut, H. Boehnhardt & S. Protopapa (2012)<br> 
+Astronomy & Astrophysics <b>546</b>, L115
+<td><a href="MBOSS2.pdf">Full PDF</a> 
+  <br><a href="aa19566-12_tap.pdf">A&A PDF</a>
+
+<tr><td><a href="http://dx.doi.org/10.1051/0004-6361/201219566">DOI:10.1051/0004-6361/201219566</a> 
+<tr><td><a href="http://arxiv.org/abs/1209.1896">arXiv:1209.1896</a>
+<tr><td> <a href="http://adsabs.harvard.edu/abs/2012A%26A...546A.115H">ADS:2012A&26A...546A.115H</a>
+    <td><a href="hainaut12.bib">BibTex</a>
+</table>
+</center>
+
+
+
+<p>The visible and near-infrared magnitudes and colours are collected
+from the literature. Only measurements identified as "simultaneous"
+(i.e. within less than about an hour from each-other) are combined
+into colours, so not to introduce rotation artifacts. 
+
+<p>The number of measurements is now large enough so that data-sets with
+an internal high dispersion can be safely identified and removed. The
+rejection method is safe for individual outliers; it is described in the paper.
+
+<p>The object type is defined using physico-dynamical classes
+derived from those from Gladman et al. in the SSBN book
+[<a href="http://adsabs.harvard.edu/abs/2008ssbn.book...43G">ADS</a>].
+
+<p>The absolute <i>R</i> magnitude and the spectral gradient (slope of
+  the reflectivity spectrum derived from the colours) over the visible
+  range are derived for each object.
+
+
+<h2>Database Tables</h2>
+
+The current status of the photometric database is listed below. The data
+are avalaible from the <a href="mbossTables.html">table page</a>.
+
+
+<!--- . . . . . . . --->
+<!-- . . statCount . . . . . --->
+<center>
+<table>
+<tr>
+<th colspan=2>
+<a href=mbossTables.html>Table Page</a>
+<tr>
+<td>
+<table>
+<tr><th width=200>Item<th>Count</tr>
+<tr><td>Objects<td>   723    </tr> 
+<tr><td>Epochs<td>    2662    </tr> 
+<tr><td>Papers<td>    153    </tr> 
+
+<tr><th colspan=2>Update</tr>
+<tr><td colspan=2>Thu 9 Apr 11:39:11 CEST 2020
+</table>
+     
+<td>
+<table>
+<tr><th width=200>Class<th>Count
+<tr><td>Jupiter Trojans <td>   86   </tr>
+<tr><td>Resonant objects (3:2, Plutinos)  <td>  58  </tr>
+<tr><td>Resonant (other)<td>   32    </tr>
+<tr><td>Short Period Comets<td>  141      </tr>
+<tr><td>Long Period Comets<td>   51      </tr>
+<tr><td>Centaurs  <td>  91   </tr>
+<tr><td>Scattered Disc objects<td>  54  </tr>
+<tr><td>Detached Disk objects <td>  33    </tr>
+<tr><td>Cold Classical Disk objects <td> 94    </tr>
+<tr><td>Hot Classical Disk objects <td>  83  </tr>
+</table>
+</table>
+</center>
+<!-- . . . statCount. . . . --->
+<!--- . . . . . . . --->
+
+
+
+<h2>Plots</h2>
+
+The <a href="mbossPlots.html">plot page</a> contains an extensive
+collection of colour-colour diagrams, histograms, reflectivity
+spectra, etc... They are available as GIF previews and vectorial EPS files.
+
+<center><table width=80% border=0>
+<tr><th align="center"><a href="mbossPlots.html">Plot Page</a>
+<tr><td>
+<a href="mbossPlots.html"><img width=700 src="eleCol.gif"></a>
+</table></center>
+
+<h2>Everything</h2>
+All the plots and tables are available as one large 
+<a href="MBOSSeverything.pdf">PDF</a> document.
+
+
+<h2>Reference databases</h2>
+
+
+<p>The original, frozen databases are available here for reference:
+<a href="MBOSS1.dat">MBOSS-1</a>, from the original Hainaut & Delsanti 2003 (<a href="MBOSS1.pdf">PDF</a>, <a href="http://adsabs.harvard.edu/abs/2002A%26A...389..641H">ADS</a>), and 
+<a href="MBOSS2.dat">MBOSS-2</a> (ASCII) from the current paper.
+
+<hr>
+<!---......................................................................--->
+<!---===== FOOTER  ====--->
+
+</td>
+</tr>
+
+<tr>
+<td class="menu" align="center"><a rel="license" href="http://creativecommons.org/licenses/by/3.0/">
+<img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by/3.0/88x31.png"></a>
+
+<td>
+<b>Copyright:</b> You may use the content of these pages, including in
+publications of any type, provided you make reference to the original
+paper  
+<br><i>Hainaut, Boehnhardt & Protopapa (2012) A&A 546, A115</i>
+[<a href="http://adsabs.harvard.edu/abs/2012A%26A...546A.115H">ADS</a>
+| <a href="hainaut2012.bib">BibTeX</a> 
+| <a href="http://dx.doi.org/10.1051/0004-6361/201219566">DOI</a> 
+| <a href="http://arxiv.org/abs/1209.1896">arXiv</a>
+| <a href="xxx">ADS</a>
+] 
+and/or point to the online version at http://www.eso.org/~ohainaut/MBOSS ,
+following the  <a rel="license" href="http://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported License</a>.
+
+<tr><td class="menu">
+
+<td>
+[ 
+<a href="mailto:ohainaut@eso.org">Feedback</a>
+|
+<a href="http://www.eso.org/~ohainaut">O.R. Hainaut</a>
+|
+<a href="XXX">H. Boehnhardt</a>
+|
+<a href="XXX">S. Protopapa</a>
+|
+<a href="http://www.eso.org">ESO</a>
+]
+
+<p>Hosted by ESO - This is a private page: <i>"Any view or statement
+made is not part of an official standpoint of ESO."</i>
+
+</table>
+</table>
+</table>
+
+<!---- Google Analytics ---->
+
+
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-15416982-1");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+
+
+
+</body>
+</html>

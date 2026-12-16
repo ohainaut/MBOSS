@@ -1,0 +1,813 @@
+
+C/1983H1-IA                       -
+C/1983J1-SS                       -
+C/1984K1-Shoemak                  -
+C/1984U1-Shoemak                  -
+C/1986P1-Wilson                   -
+C/1987A1-Levy                     -
+C/1987H1-Shoemak                  -
+C/1988B1-Shoemak                  -
+C/1988C1-MP                       -
+C/1995O1-HB                       -
+C/1996B2-Hyakuta                  -
+C/1999J2                          -
+C/1999S4-LINEAR                   -
+C/2000B4                          -
+C/2001G1                          -
+C/2001M10                         -
+C/2001M10-NEAT           .         J09
+C/2001O1                          -
+C/2001OG108-LONE                  -
+C/2001Q1                          -
+C/2002CE10-LINEA                  -
+C/2002VQ94-LINEA                  -
+C/2003A2                          -
+C/2003A2-Gleason                  -
+C/2004D1-NEAT                     -
+C/2006S3-Loneos                   -
+C/2007D1-LINEAR                   -
+C/2008S3-Boattin                  -
+C/2009T1-McNaugh                  -
+C/2010D4-WISE                     -
+C/2010DG56-WISE                   -
+C/2010KW7                         -
+C/2010L3-Catalin                  -
+C/2010U3-Boattin                  -
+C/2011KP36               .      Bau+13
+C/2011P2-PANSTAR                  -
+C/2011Q1-PANSTAR                  -
+C/2012A1-PANSTAR                  -
+C/2012E1-Hill                     -
+C/2012K8-Lemmon                   -
+C/2012LP26-Palom                  -
+C/2012Q1-Kowalsk                  -
+C/2013C2                          -
+C/2013E1-McNaugh                  -
+C/2013H2-Boattin                  -
+C/2013P3-Palomar                  -
+C/2013P4                          -
+C/2014AA52-CATAL                  -
+C/2014B1-Schwarz                  -
+C/2014R1-Borisov                  -
+C/2014W6-Catalin                  -
+C/2014XB8-PANSTA                  -
+C/2015B1-PANSTAR                  -
+Nereid                            -
+P/1991L3-Levy                     -
+P/1993W1-Mueller                  -
+P/1994A1-Kushida                  -
+P/1994J3-Shoemak                  -
+P/1995A1-Jedicke                  -
+P/1996A1-Jedicke                  -
+P/1997C1-Gehrels                  -
+P/1997G1-Montani                  -
+P/1997V1-Larsen                   -
+P/1998S1-LM                       -
+P/1999D1-Hermann                  -
+P/1999RO28-LONEO                  -
+P/2004A1                          -
+P/2004A1-Loneos          .         J09
+P/2005S2-Skiff           .         J09
+P/2005T3-Read            .         J09
+P/2011S1-Gibbs                    -
+Phoebe                   .      Lel+13
+Sycorax                  .      Lel+13
+1P/Halley                         -
+2P/Encke                          -
+4P/Faye                           -
+6P/dArrest                        -
+7P/PW                             -
+8P/Tuttle                         -
+9P/Tempel1                        -
+10P/Tempel2                       -
+14P/Wolf                          -
+15P/Finlay                        -
+16P/Brooks2                       -
+17P/Holmes                        -
+19P/Borrelly                      -
+21P/GZ                            -
+22P/Kopff                         -
+24P/Schaumasse                    -
+26P/GS                            -
+28P/Neujmin1                      -
+30P/Reinmuth1                     -
+31P/SW2                           -
+32P/ComasSola                     -
+33P/Daniel                        -
+36P/Whipple                       -
+37P/Forbes                        -
+39P/Oterma               .         J09
+40P/Vaisala1                      -
+41P/TG                            -
+42P/Neujmin3                      -
+43P/WH                            -
+44P/Reinmuth2                     -
+45P/HMP                           -
+46P/Wirtanen                      -
+47P/AJ                            -
+48P/Johnson                       -
+49P/AR                            -
+50P/Arend                         -
+51P/Harrington                    -
+52P/HA                            -
+53P/VanBiesbroec                  -
+55P/TT                            -
+56P/SB                            -
+57P/dTND                          -
+58P/JN                            -
+59P/KK                            -
+60P/Tsuchinshan2                  -
+61P/SS                            -
+62P/Tsuchinshan1                  -
+63P/Wild1                         -
+64P/SG                            -
+65P/Gunn                          -
+67P/CG                            -
+68P/Klemola                       -
+69P/Taylor                        -
+70P/Kojima                        -
+71P/Clark                         -
+72P/DF                            -
+73P/SW3                           -
+73P/SW3C                          -
+74P/SC                            -
+75P/Kohoutek                      -
+76P/WKI                           -
+77P/Longmore                      -
+78P/Gehrels2                      -
+79P/dTH                           -
+81P/Wild2                         -
+82P/Gehrels3                      -
+84P/Giclas                        -
+86P/Wild3                         -
+87P/Bus                           -
+88P/Howell                        -
+89P/Russell2                      -
+90P/Gehrels1                      -
+91P/Russell3                      -
+92P/Sanguin                       -
+93P/HL                            -
+94P/Russell4                      -
+96P/Machholz1                     -
+97P/MB                            -
+98P/Takamizawa                    -
+99P/Kowal1                        -
+100P/Hartley1                     -
+101P/Chernykh                     -
+103P/Hartley2                     -
+104P/Kowal2                       -
+105P/SB                           -
+106P/Schuster                     -
+107P/WH                           -
+109P/ST                           -
+110P/Hartley3                     -
+111P/HRC                          -
+112P/UN                           -
+113P/Spitaler                     -
+114P/WS                           -
+115P/Maury                        -
+116P/Wild4                        -
+117P/HRA                          -
+118P/SL                           -
+119P/PH                           -
+120P/Mueller1                     -
+121P/SH                           -
+123P/WH                           -
+124P/Mrkos                        -
+125P/Spacewatch                   -
+126P/IRAS                         -
+128P/SH                           -
+129P/SL                           -
+130P/McNH                         -
+131P/Mueller2                     -
+132P/HRA                          -
+134P/KV                           -
+135P/SL                           -
+136P/Mueller3                     -
+137P/SL                           -
+138P/SL                           -
+139P/VO                           -
+140P/BS                           -
+141P/Machholz2                    -
+143P/KM                           -
+144P/Kushida                      -
+147P/KM                           -
+148P/AL                           -
+152P/HL                           -
+154P/Brewington                   -
+165P/LINEAR              .         J09       KB00
+166P/2001T4              .         J09
+166P/NEAT                         -
+167P/2004PY42                     -
+167P/CINEOS                       -
+204P/Wild2                        -
+1172-Aneas                        -
+1173-Anchises                     -
+1647-Menelaus                     -
+1871-Astyanax                     -
+1994ES2                           -
+1994EV3                           -
+1994TA                            -
+1995DB2                           -
+1995DC2                           -
+1995FB21                          -
+1995HM5                  .      Ful+08
+1996KV1                           -
+1996RQ20                 .      Ful+08       RB07
+1996RR20                 .      Ful+08
+1996TC68                          -
+1996TK66                 .      Ful+08
+1996TS66                 .      Ful+08     Vil+14
+1997CT29                          -
+1997GA45                          -
+1997QH4                  .      Ful+08
+1997RL13                          -
+1997RX9                  .        RB07
+1998FS144                         -
+1998HL151                .        RB07
+1998KS65                          -
+1998KY61                          -
+1998UR43                 .      Ful+08
+1998WS31                 .      Ful+08
+1998WU24                 .      Ful+08
+1998WV24                          -
+1998WV31                 .      Ful+08
+1998WW31                          -
+1998WW31+B                        -
+1998WX24                          -
+1998WX31                          -
+1998WY24                          -
+1998WZ31                 .      Ful+08
+1999CB119                .      Ful+08
+1999CF119                .      Ful+08
+1999CH119                         -
+1999CJ119                         -
+1999CL119                         -
+1999CQ133                         -
+1999CX131                .      Ful+08
+1999HJ12                          -
+1999HS11                 .      Ful+08
+1999HV11                          -
+1999LE31                          -
+1999OD4                           -
+1999OH4                  .        RB07
+1999OJ4                  .      Ful+08
+1999OJ4+B                         -
+1999OK4                  .        RB07
+1999RB215                .       MPC08
+1999RC215                         -
+1999RT214                         -
+1999RU214                .       MPC08
+1999RW215                .       MPC08
+1999RX214                .      Ful+08
+1999TR11                          -
+1999XY143                         -
+2000AF255                         -
+2000CE105                         -
+2000CF105                         -
+2000CF105+B                       -
+2000CG105                .        RB07     SNO+10
+2000CK105                         -
+2000CL104                .      Ful+08
+2000CO105                         -
+2000CP104                         -
+2000FS53                          -
+2000FV53                          -
+2000FZ53                          -
+2000GM137                .      Duf+14
+2000GV146                         -
+2000HE46                          -
+2000KK4                           -
+2000KL4                           -
+2000OP67                 .       MPC08
+2000OU69                          -
+2000OX67                 .      Ful+08
+2000PD30                          -
+2000PH30                          -
+2000QL251                .       MPC08
+2000QL251+B                       -
+2000QN251                .       MPC08
+2000SR331                .       MPC08
+2001FL185                         -
+2001FM194                         -
+2001KA77                 .      Ful+08     Vil+14
+2001KD77                 .      Ful+08     Mom+12
+2001KG77                          -
+2001KY76                          -
+2001OG109                         -
+2001OK108                         -
+2001QC298                .        RB07     SNO+10     Vil+14
+2001QC298+B                       -
+2001QE298                .       MPC08
+2001QR322                .       MPC08       ST06
+2001QS322                .      Vil+14
+2001QW322+A                       -
+2001QW322+B                       -
+2001QX322                         -
+2001UP18                 .       MPC08
+2001XU254                         -
+2001XZ255                         -
+2002CB249                         -
+2002GH32                 .        RB07     SNO+10     Vil+14
+2002GV32                 .      Ful+08
+2002GW32                 .       MPC08
+2002PQ152                         -
+2002PU170                .       MPC08
+2002VD130                .       MPC08
+2002VV130                .       MPC08
+2002XV93                 .      Mom+12
+2003EL61c                .        RB07
+2003FZ129                         -
+2003HA57                 .        RB07
+2003HX56                 .        RB07
+2003LA7                  .       MPC08
+2003QA92                          -
+2003QD112                .         J09
+2003QK91                          -
+2003QQ91                          -
+2003QR91                 .      Vil+14
+2003QX91                 .       MPC08
+2003QY90                          -
+2003QY90+B                        -
+2003SQ317                .        RB07     SNO+10
+2003TH58                 .        RB07     SNO+10
+2003TJ58                          -
+2003TJ58+B                        -
+2003UT292                .      Mom+12
+2003UY291                .         S10      She10
+2003WN188                         -
+2003WU188                .      Vil+14
+2003YQ179                .       MPC08
+2004DA62                          -
+2004OJ14                          -
+2004PB108                         -
+2004PB108+B                       -
+2004PW107                .       MPC08
+2004PY42                 .      Bau+13        J09
+2004QQ26                 .      Duf+14
+2004TT357                .       MPC08
+2004TV357                .       MPC08
+2004TX357                .       MPC08
+2004UP10                 .        ST06
+2004XR190                         -
+2005CA79                 .       MPC08
+2005SE278                .       MPC08
+2005TN53                 .        ST06
+2005TN74                 .       MPC08
+2005TO74                 .        ST06
+2006RJ103                         -
+2007NC7                           -
+2007TJ422                         -
+2007VH305                .      Bau+13
+2007VL305                .       MPC08
+2008JS14                 .      Bau+13
+2009QV38                 .      Bau+13
+2009YG19                          -
+2010BK118                .      Bau+13
+2010BL4                  .      Bau+13
+2010EK139                .     Pal+12,
+2010ES65                 .      Bau+13
+2010FH92                 .      Bau+13
+2010GW147                .      Bau+13
+2010GW64                 .      Bau+13
+2010JH124                .      Bau+13
+2010KW7                  .      Bau+13
+2010LG61                 .      Bau+13
+2010OM101                .      Bau+13
+2010OR1                  .      Bau+13
+2010PO58                 .      Bau+13
+2010TS191                         -
+2010TT191                         -
+2010WG9                  .      Bau+13
+2011HM102                         -
+2011MM4                  .      Bau+13
+2012DR30                 .      Kis+13
+2012VP113                         -
+2012YO6                           -
+2013AZ60                          -
+2013BL76                          -
+2013BO16                 .       MPC08
+2013CB204                .       MPC08
+2013CX217                         -
+2013CY197                         -
+2013EZ75                 .       Br+05
+2013KY18                          -
+2013LD16                          -
+2013NS11                          -
+2013RY98                 .       MPC08
+2013ST39                 .      Bau+13
+2013TZ158                .      Bau+13        J09
+2013YG48                          -
+2014CW14                          -
+2014QO441                         -
+2060-Chiron              .      For+13     Ful+08     Mee+09     Rom+03
+2223-Sarpedon                     -
+2357-Phereclos                    -
+3548-Eurybates                    -
+4035-1986WD                       -
+4829-Sergestus                    -
+5130-Ilioneus                     -
+5145-Pholus              .      Cru+98     Duf+14     Ful+08
+5244-Amphilochos                  -
+5258-1989AU1                      -
+5511-Cloanthus                    -
+6545-1986TR6                      -
+6998-Tithonus                     -
+7066-Nessus              .      Duf+14     Ful+08
+7352-1994CO                       -
+8405-Asbolus             .      Duf+14     Ful+08     Ker+00
+9030-1989UX5                      -
+9430-Erichthonio                  -
+9818-Eurymachos                   -
+10199-Chariklo           .      For+13     Ful+08     Gui+09
+10370-Hylonome           .      Duf+14     Ful+08
+11089-1994CS8                     -
+11351-Leucus                      -
+11488-1988RM11                    -
+11663-1997GO24                    -
+12917-1998TG16                    -
+12921-1998WZ5                     -
+13463-Antiphos                    -
+13862-1999XT160                   -
+14707-2000CC20                    -
+15094-Polymele                    -
+15502-1999NV27                    -
+15504-1999RG33                    -
+15535-2000AT177                   -
+15760-Albion             .      Ful+08        MPC
+15788-1993SB             .      Ful+08
+15789-1993SC             .      Ful+08       JL01
+15807-1994GV9                     -
+15809-1994JS             .       MPC08
+15810-Arawn              .         MPC
+15820-1994TB             .      Ful+08     Lel+13
+15836-1995DA2            .       MPC08
+15874-1996TL66           .      Ful+08     SaS+12
+15875-1996TP66           .      Ful+08     Mom+12
+15883-1997CR29           .      Ful+08
+15977-1998MA11                    -
+16684-1994JQ1            .      Ful+08
+17416-1988RR10                    -
+18060-1999XJ156                   -
+18137-2000OU30                    -
+18268-Dardanos                    -
+18493-Demoleon                    -
+18940-2000QV49                    -
+19255-1994VK8            .      Ful+08
+19299-1996SZ4            .      Ful+08
+19308-1996TO66           .      Ful+08     Pei+12       RB07
+19521-Chaos              .      Ful+08        MPC     Vil+12
+20000-Varuna             .      Ful+08     Lel+13        MPC     Pei+12
+20108-1995QZ9                     -
+20161-1996TR66           .       MPC08
+20738-1999XG191                   -
+23549-Epicles                     -
+23694-1997KZ3                     -
+24233-1999XD94                    -
+24341-2000AJ87                    -
+24380-2000AA160                   -
+24390-2000AD177                   -
+24420-2000BU22                    -
+24426-2000CR12                    -
+24444-2000OP32                    -
+24452-2000QU167                   -
+24467-2000SS165                   -
+24835-1995SM55           .      Ful+08     Pei+12     Rab+08       RB07
+24952-1997QJ4            .      Ful+08
+24978-1998HJ151                   -
+25347-1999RQ116                   -
+26181-1996GQ21           .      Ful+08     Pei+12
+26308-1998SM165          .      Ful+08     Lel+13      MPC08
+26308-1998SM165+B                 -
+26375-1999DE9            .      Ful+08     Lel+13     Pei+12
+28958-2001CQ42                    -
+28978-Ixion              .      Ful+08     Lel+13        MPC
+29981-1999TD10           .      Ful+08     Pei+12
+30698-Hippokoon                   -
+31820-1999RT186                   -
+31821-1999RK225                   -
+31824-Elatus             .      Duf+14     Ful+08     Pei+12
+32430-2000RQ83                    -
+32532-Thereus            .      Duf+14     Ful+08     Pei+12
+32615-2001QU277                   -
+32794-1989UE5                     -
+32929-1995QY9            .      Ful+08
+33001-1997CU29           .      Ful+08
+33128-1998BU48           .      Ful+08
+33340-1998VG44           .      Ful+08     Lel+13
+34785-2001RG87                    -
+35671-1998SN165          .      Ful+08     Vil+14
+38083-Rhadamanth         .      Ful+08        MPC
+38084-1999HB12           .      Ful+08
+38628-Huya               .      For+13     Ful+08        MPC     Pei+12
+39285-2001BP75                    -
+40314-1999KR16           .      Ful+08     SaS+12
+42301-2001UR163          .      Ful+08     Pei+12
+42355-Typhon             .      Ful+08     Pei+12     SaS+12
+42355-Typhon+B                    -
+43212-2000AL113                   -
+44594-1999OX3            .      Ful+08     Lel+13     Pei+12
+45802-2000PV29                    -
+47171-Lempo              .      Ful+08     Mom+12        MPC     Pei+12     PPP+09
+47171-Lempo+B                     -
+47932-2000GN171          .      Ful+08     Mom+12     Pei+12
+47967-2000SL298                   -
+48249-2001SY345                   -
+48252-2001TL212                   -
+48639-1995TL8            .      Ful+08     Lel+13
+49036-Pelion             .      Ful+08
+50000-Quaoar             .     DOCM+09     For+13        MPC     Pei+12
+51359-2000SC17                    -
+52747-1998HM151                   -
+52872-Okyrhoe            .      Duf+14     Ful+08     Pei+12
+52975-Cyllarus           .      Duf+14     Ful+08
+53469-2000AX8                     -
+54520-2000PJ30                    -
+54598-Bienor             .      Duf+14     Ful+08     Pei+12
+55565-2002AW197          .      Ful+08     Pei+12       RB07     Vil+14
+55576-Amycus             .      Duf+14     Ful+08
+55636-2002TX300          .      Ful+08     Lel+13     Lic+06     Pei+12     Rab+08       RB07
+55637-2002UX25           .      For+13     Ful+08     Pei+12
+55638-2002VE95           .      BAR+06     Ful+08     Mom+12     Pei+12
+56968-2000SA92                    -
+58534-Logos              .      Ful+08        MPC
+58534-Logos+B                     -
+59358-1999CL158          .      Ful+08
+60454-2000CH105          .      Ful+08
+60458-2000CM114                   -
+60458-2000CM114+B                 -
+60558-Echeclus           .      Duf+14     Ful+08        J09
+60608-2000EE173          .      Ful+08
+60620-2000FD8            .      Ful+08
+60621-2000FE8            .      Ful+08
+63252-2001BL41           .      Duf+14     Ful+08
+65150-2002CA126                   -
+65225-2002EK44                    -
+65407-2002RP120                   -
+65489-Ceto               .      Pei+12     SaS+12
+65489-Ceto+B                      -
+66452-1999OF4            .      Ful+08
+66652-Borasisi           .      Ful+08        MPC     Vil+14
+66652-Borasisi+B                  -
+69986-1998WW24           .      Ful+08
+69987-1998WA25                    -
+69988-1998WA31           .      Ful+08      MPC08
+69990-1998WU31           .      Ful+08
+73480-2002PN34           .      Pei+12     SaS+12
+76804-2000QE                      -
+78799-2002XW93           .      Vil+12
+79360-Sila-Nunam         .      Ful+08        MPC     Pei+12     Vil+12
+79360-Sila-Nunam+B                -
+79978-1999CC158          .      Ful+08
+79983-1999DF9            .      Ful+08
+80806-2000CM105                   -
+82075-2000YW134          .      Ful+08
+82155-2001FZ173          .      Ful+08
+82158-2001FP185          .      Ful+08     SaS+12
+83982-Crantor            .      Duf+14     Ful+08
+84522-2002TC302          .      For+13      MPC08     Pei+12     Rab+08
+84709-2002VW120                   -
+84719-2002VR128          .      Mom+12
+84922-2003VS2            .      Mom+12     Pei+12
+85627-1998HP151                   -
+85633-1998KR65           .      Ful+08
+86047-1999OY3            .        RB07     SNO+10
+86177-1999RY215          .      Ful+08     SNO+10     Vil+14
+87269-2000OO67                    -
+87555-2000QB243          .      Ful+08
+88269-2001KF77                    -
+88611-Teharonhia         .         MPC     Vil+14
+88611-Teharonhia+B                -
+90377-Sedna              .      BAR+05     Ful+08        MPC    Pal+12,     Pei+12
+90482-Orcus              .      For+13     Ful+08        MPC     Pei+12
+90568-2004GV9            .      Pei+12     Rab+08     Vil+12
+91133-1998HK151          .      Ful+08
+91205-1998US43           .      Ful+08
+91554-1999RZ215          .      Ful+08
+95625-2002GX32           .       MPC08
+95626-2002GZ32           .      Duf+14     Ful+08
+99328-2001UY123                   -
+105685-2000SC51                   -
+111113-2001VK85                   -
+118228-1996TQ66          .      Ful+08
+118378-1999HT11          .       MPC08
+118379-1999HC12          .      Ful+08
+118698-2000OY51          .       MPC08
+118702-2000OM67                   -
+119066-2001KJ76          .       MPC08
+119067-2001KP76          .       MPC08
+119068-2001KC77          .       MPC08
+119070-2001KP77          .      Ful+08      MPC08
+119315-2001SQ73          .      Duf+14
+119951-2002KX14          .      Pei+12     Vil+12
+119956-2002PA149         .       MPC08
+119976-2002VR130         .      Duf+14
+119979-2002WC19          .      Lel+13      MPC08
+120061-2003CO1           .      Duf+14
+120132-2003FY128         .      Pei+12     SaS+12
+120178-2003OP32          .      Rab+08       RB07
+120181-2003UR292         .      Vil+14
+120216-2004EW95          .      Mom+12
+120347-Salacia           .      For+13       RB07     SNO+10
+120347-Salacia+B                  -
+120348-2004TY364         .      Lel+13
+120453-1988RE12                   -
+121725-Aphidas           .      Ful+08
+123509-2000WK183                  -
+123509-2000WK183+B                -
+124729-2001SB173                  -
+126154-2001YH140         .       MPC08
+127546-2002XU93          .      SaS+12
+129772-1999HR11          .      Ful+08
+130391-2000JG81          .       MPC08
+131695-2001XS254                  -
+131696-2001XT254         .       MPC08
+131697-2001XH255         .       MPC08
+133067-2003FB128                  -
+134340-Pluto                      -
+134340-Pluto+A           .      Bui+10     Bui+92
+134340-Pluto             .      Ful+08
+134340-Pluto+B           .      Bui+92
+134340-Pluto+C                    -
+134340-Pluto+D                    -
+134568-1999RH215         .       MPC08
+134860-2000OJ67          .      Ful+08
+134860-2000OJ67+B                 -
+135024-2001KO76          .       MPC08
+135182-2001QT322         .      Vil+14
+135571-2002GG32          .       MPC08
+135742-2002PB171         .       MPC08
+136108-Haumea            .      For+13     Ful+08      Lac09        MPC      PA+09     Pei+12     Rab+08     Tru+07
+136120-2003LG7           .       MPC08
+136199-Eris              .      Ful+08     Lel+13        MPC
+136204-2003WL7           .      Duf+14
+136472-Makemake          .       Br+07     Lel+13        MPC       RB07
+137294-1999RE215         .      Ful+08
+137295-1999RB216         .      Ful+08      MPC08
+138537-2000OK67          .      Vil+14
+143685-2003SS317         .       MPC08
+143707-2003UY117         .       MPC08
+143751-2003US292         .       MPC08
+144897-2004UX10          .      Mom+12
+145451-2005RM43          .      Rab+08
+145452-2005RN43          .      Vil+12
+145453-2005RR43          .       PA+07     Rab+08       RB07
+145480-2005TB190         .      SaS+12
+145486-2005UJ438         .      Duf+14
+148209-2000CR105                  -
+148780-Altjira           .      Ful+08     Vil+14
+148780-Altjira+B                  -
+148975-2001XA255         .      Bau+13
+149349-2002VA131         .       MPC08
+149560-2003QZ91                   -
+150642-2001CZ31          .      Ful+08
+160147-2001KN76          .       MPC08
+160427-2005RL43                   -
+163135-2002CT22                   -
+163216-2002EN68                   -
+168700-2000GE147                  -
+168703-2000GP183         .      Ful+08
+174567-Varda             .      Vil+14
+175113-2004PF115         .      Mom+12
+181708-1993FW            .      Ful+08
+181855-1998WT31          .      Ful+08       RB07     SNO+10
+181867-1999CV118         .       MPC08
+181871-1999CO153         .       MPC08
+181874-1999HW11                   -
+181902-1999RD215                  -
+182222-2000YU1           .       MPC08
+182294-2001KU76          .       MPC08
+182397-2001QW297                  -
+182933-2002GZ31                   -
+182934-2002GJ32          .      Ful+08     Vil+14
+183964-2004DJ71          .       MPC08
+192388-1996RD29                   -
+192929-2000AT44                   -
+202421-2005UQ513         .        RB07     SNO+10     Vil+14
+208996-2003AZ84          .      Ful+08     Mom+12     Rab+08
+225088-Gonggong          .      SaS+12
+229762-2007UK126         .      SaS+12
+230965-2004XA192         .      Vil+14
+248835-2006SX368         .      Duf+14
+250112-2002KY14          .      Duf+14
+275809-2001QY297         .      Ful+08     Vil+14
+275809-2001QY297+B                -
+278361-2007JJ43                   -
+281371-2008FC76          .      Duf+14
+303775-2005QU182         .      SaS+12
+307251-2002KW14          .      Vil+14
+307261-2002MS4           .      Vil+12
+307463-2002VU130         .      Mom+12
+307616-2003QW90                   -
+307982-2004PG115                  -
+308193-2005CB79          .        RB07
+308933-2006SQ372                  -
+309139-2006XQ51          .      Bau+13
+309239-2007RW10          .       dlF12     SaS+12
+309737-2008SJ236         .      Bau+13
+309741-2008UZ6                    -
+310071-2010KR59          .      Bau+13
+315898-2008QD4                    -
+316431-2010TH167         .      Bau+13
+328884-2010LJ109         .      Bau+13
+330759-2008SO218         .      Bau+13
+332685-2009HH36          .      Bau+13
+336756-2010NV1           .      Bau+13
+341275-2007RG283                  -
+341520-Mors-Somn                  -
+341520-Mors-Somn+A                -
+341520-Mors-Somn+B                -
+342842-2008YB3           .      Bau+13      She10
+346889-Rhiphonos                  -
+349933-2009YF7                    -
+382004-2010RM64          .      Bau+13
+385185-1993RO            .      Ful+08
+385191-1997RT5                    -
+385194-1998KG62          .      Ful+08
+385199-1999OE4           .      Ful+08
+385437-2003GH55          .      Vil+14
+385446-Manwe             .       MPC08
+385446-Manwe+B                    -
+385527-2004OK14          .       MPC08
+385571-Otrera                     -
+385607-2005EO297         .       MPC08        S10      She10
+385695-2005TO74                   -
+413666-2005VJ119         .      Bau+13
+416400-2003UZ117         .        RB07
+418993-2009MS9                    -
+427507-2002DH5           .      Ful+08
+427581-2003QB92          .       MPC08
+444030-2004NT33          .      Vil+14
+444745-2007JF43          .       MPC08
+445473-2010VZ98                   -
+447178-2005RO43          .      Duf+14
+449097-2012UT68                   -
+455171-1999OM4           .      Ful+08
+455502-2003UZ413                  -
+459865-2013XZ8                    -
+459971-2014ON6                    -
+463368-2012VU85                   -
+463663-2014HY123                  -
+469306-1999CD158         .      Ful+08      MPC08       RB07     SNO+10
+469333-2000PE30          .      Ful+08
+469362-2001KB77                   -
+469372-2001QF298         .      Ful+08     Mom+12
+469420-2001XP254         .       MPC08
+469438-2002GV31          .      Vil+12
+469505-2003FE128         .       MPC08
+469514-2003QA91          .      Vil+14
+469615-2004PT107         .        RB07     SNO+10     Vil+14
+469705-2005EF298         .      Vil+12
+469708-2005GE187         .      SNO+10
+469750-2005PU21                   -
+469987-2006HJ123         .      Mom+12
+470308-2007JH43          .       MPC08
+470309-2007JK43                   -
+470316-2007OC10          .      SaS+12
+470599-2008OG19                   -
+471143-Dziewanna                  -
+471339-2011ON45                   -
+474640-2004VN112                  -
+506479-2003HB57                   -
+508770-1995WY2           .      Ful+08
+508788-2000CQ114                  -
+508788-2000CQ114+B                -
+523588-2000CN105                  -
+523591-2001QD298         .      Vil+14
+523597-2002QX47                   -
+523620-2007RH283                  -
+523622-2007TG422                  -
+523676-2013UL10                   -
+523785-2015CM3                    -
+523794                            -
+523899-1997CV29                   -
+523955-1998UU43          .       MPC08
+523965-1998XY95          .      Ful+08
+523983-1999RY214         .      Ful+08
+524049-2000CQ105                  -
+524217-2001RZ143         .      Vil+12
+524365-2001XQ254         .       MPC08
+524366-2001XR254         .      Vil+14
+524366-2001XR254+B                -
+524460-2002GF32          .      Ful+08
+524834-2003YL179                  -
+525462-2005EO304                  -
+525462-2005EO304+B                -
+525815-2005SD278         .       MPC08
+525816-2005SF278         .       MPC08
+527328-2007TK422                  -
+527443-2007UM126                  -
+527603-2007VJ305                  -
+527604                            -
+528219-2008KV42          .         S10      She10
+530664                            -
+530930                            -
+#EOF-- 
+(c) Hainaut 2012 -  Updated on Wed 15 Apr 19:16:26 CEST 2020
+---
+You may use the content of these pages, including in publications of
+any type, provided you make reference to the original paper 
+       Hainaut, Boehnhardt & Protopapa (2012) A&A, 546, L115
+and/or point to the online version at http://www.eso.org/~ohainaut/MBOSS 
+following the Creative Commons Attribution 3.0 Unported License,
+http://creativecommons.org/licenses/by/3.0/

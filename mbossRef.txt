@@ -1,0 +1,813 @@
+
+C/1983H1-IA              (001)     Lam+05
+C/1983J1-SS              (001)     Lam+05
+C/1984K1-Shoemak         (001)     Lam+05
+C/1984U1-Shoemak         (001)     Lam+05
+C/1986P1-Wilson          (001)     Lam+05
+C/1987A1-Levy            (001)     Lam+05
+C/1987H1-Shoemak         (001)     Lam+05
+C/1988B1-Shoemak         (001)     Lam+05
+C/1988C1-MP              (001)     Lam+05
+C/1995O1-HB              (002)       LT09     Lam+05
+C/1996B2-Hyakuta         (001)     Lam+05
+C/1999J2                 (011)     Mee+09
+C/1999S4-LINEAR          (001)     Lam+05
+C/2000B4                 (006)  Bauer+03b
+C/2001G1                 (002)     Mee+09
+C/2001M10                (002)        J09
+C/2001M10-NEAT                    -
+C/2001O1                 (001)     Mee+09
+C/2001OG108-LONE         (001)     Lam+05
+C/2001Q1                 (002)     Mee+09
+C/2002CE10-LINEA         (002)      Jew05
+C/2002VQ94-LINEA         (001)      Jew05
+C/2003A2                 (004)     Mee+09
+C/2003A2-Gleason         (001)      Jew15
+C/2004D1-NEAT            (001)      Jew15
+C/2006S3-Loneos          (001)      Jew15
+C/2007D1-LINEAR          (001)      Jew15
+C/2008S3-Boattin         (002)      Jew15
+C/2009T1-McNaugh         (001)      Jew15
+C/2010D4-WISE            (001)      Jew15
+C/2010DG56-WISE          (001)      Jew15
+C/2010KW7                (001)     Bau+13
+C/2010L3-Catalin         (001)      Jew15
+C/2010U3-Boattin         (003)      Jew15
+C/2011KP36               (001)     Bau+13
+C/2011P2-PANSTAR         (003)      Jew15
+C/2011Q1-PANSTAR         (002)      Jew15
+C/2012A1-PANSTAR         (001)      Jew15
+C/2012E1-Hill            (001)      Jew15
+C/2012K8-Lemmon          (001)      Jew15
+C/2012LP26-Palom         (003)      Jew15
+C/2012Q1-Kowalsk         (006)      Jew15
+C/2013C2                 (004)      Jew15
+C/2013E1-McNaugh         (001)      Jew15
+C/2013H2-Boattin         (001)      Jew15
+C/2013P3-Palomar         (001)      Jew15
+C/2013P4                 (003)      Jew15
+C/2014AA52-CATAL         (001)      Jew15
+C/2014B1-Schwarz         (001)      Jew15
+C/2014R1-Borisov         (001)      Jew15
+C/2014W6-Catalin         (001)      Jew15
+C/2014XB8-PANSTA         (001)      Jew15
+C/2015B1-PANSTAR         (001)      Jew15
+Nereid                   (001)      RST07
+P/1991L3-Levy            (001)     Lam+05
+P/1993W1-Mueller         (001)     Lam+05
+P/1994A1-Kushida         (001)     Lam+05
+P/1994J3-Shoemak         (001)     Lam+05
+P/1995A1-Jedicke         (001)     Lam+05
+P/1996A1-Jedicke         (001)     Lam+05
+P/1997C1-Gehrels         (001)     Lam+05
+P/1997G1-Montani         (001)     Lam+05
+P/1997V1-Larsen          (001)     Lam+05
+P/1998S1-LM              (001)     Lam+05
+P/1999D1-Hermann         (001)     Lam+05
+P/1999RO28-LONEO         (001)     Lam+05
+P/2004A1                 (001)        J09
+P/2004A1-Loneos                   -
+P/2005S2-Skiff                    -
+P/2005T3-Read                     -
+P/2011S1-Gibbs           (001)      Jew15
+Phoebe                   (001)     Lel+13
+Sycorax                  (001)     Lel+13
+1P/Halley                (002)     Lam+05       TK89
+2P/Encke                 (006)        J02      MHM04     Lam+05       LJ90
+4P/Faye                  (002)     Lam+05       LT09
+6P/dArrest               (003)      MHM04        J02     Lam+05
+7P/PW                    (002)      SFL05     Lam+05
+8P/Tuttle                (002)     Lam+05       LT09
+9P/Tempel1               (014)      MHM04     Lam+05
+10P/Tempel2              (010)       JL89      MHM04     Lam+05       JM88       LT09
+14P/Wolf                 (002)      SFL05     Lam+05
+15P/Finlay               (001)     Lam+05
+16P/Brooks2              (001)     Lam+05
+17P/Holmes               (002)     Lam+05       LT09
+19P/Borrelly             (001)     Lam+05
+21P/GZ                   (002)     Lam+05      Luu93
+22P/Kopff                (004)      MHM04     Lam+05     Lam+02       LT09
+24P/Schaumasse           (001)     Lam+05
+26P/GS                   (002)     HBO+99     Lam+05
+28P/Neujmin1             (011)       JM88     Del+01      MHM04     Lam+05      CHM87
+30P/Reinmuth1            (001)     Lam+05
+31P/SW2                  (001)     Lam+05
+32P/ComasSola            (001)     Lam+05
+33P/Daniel               (001)     Lam+05
+36P/Whipple              (001)     Lam+05
+37P/Forbes               (002)     Lam+05       LT09
+39P/Oterma               (003)  Bauer+03b        J09     Lam+05
+40P/Vaisala1             (001)     Lam+05
+41P/TG                   (001)     Lam+05
+42P/Neujmin3             (001)     Lam+05
+43P/WH                   (001)     Lam+05
+44P/Reinmuth2            (002)     Lam+05       LT09
+45P/HMP                  (002)     Lam+05       LT09
+46P/Wirtanen             (003)      MHM04     Lam+05       LT09
+47P/AJ                   (002)     Lam+05       LT09
+48P/Johnson              (001)     Lam+05
+49P/AR                   (003)     Low+03     Lam+05     Mil+88
+50P/Arend                (002)     Lam+05       LT09
+51P/Harrington           (001)     Lam+05
+52P/HA                   (001)     Lam+05
+53P/VanBiesbroec         (002)      MHM04     Lam+05
+55P/TT                   (002)     Lam+05       LT09
+56P/SB                   (001)     Lam+05
+57P/dTND                 (001)     Lam+05
+58P/JN                   (001)     Lam+05
+59P/KK                   (002)     Lam+05       LT09
+60P/Tsuchinshan2         (001)     Lam+05
+61P/SS                   (001)     Lam+05
+62P/Tsuchinshan1         (001)     Lam+05
+63P/Wild1                (002)     Lam+05       LT09
+64P/SG                   (001)     Lam+05
+65P/Gunn                 (001)     Lam+05
+67P/CG                   (002)     Lam+05       LT09
+68P/Klemola              (001)     Lam+05
+69P/Taylor               (001)     Lam+05
+70P/Kojima               (002)     Lam+05       LT09
+71P/Clark                (002)     Lam+05       LT09
+72P/DF                   (001)     Lam+05
+73P/SW3                  (001)     HBO+99
+73P/SW3C                 (001)     Lam+05
+74P/SC                   (001)     Lam+05
+75P/Kohoutek             (001)     Lam+05
+76P/WKI                  (001)     Lam+05
+77P/Longmore             (001)     Lam+05
+78P/Gehrels2             (001)     Lam+05
+79P/dTH                  (001)     Lam+05
+81P/Wild2                (001)     Lam+05
+82P/Gehrels3             (001)     Lam+05
+84P/Giclas               (002)     Lam+05       LT09
+86P/Wild3                (003)      MHM04     Lam+05       LT09
+87P/Bus                  (002)      MHM04     Lam+05
+88P/Howell               (001)     Lam+05
+89P/Russell2             (001)     Lam+05
+90P/Gehrels1             (001)     Lam+05
+91P/Russell3             (001)     Lam+05
+92P/Sanguin              (002)      SFL05     Lam+05
+93P/HL                   (001)      MHM04
+94P/Russell4             (001)     Lam+05
+96P/Machholz1            (002)      MHM04     Lam+05
+97P/MB                   (001)     Lam+05
+98P/Takamizawa           (001)     Lam+05
+99P/Kowal1               (001)     Lam+05
+100P/Hartley1            (001)     Lam+05
+101P/Chernykh            (001)     Lam+05
+103P/Hartley2            (001)     Lam+05
+104P/Kowal2              (001)     Lam+05
+105P/SB                  (001)     Lam+05
+106P/Schuster            (002)     Lam+05       LT09
+107P/WH                  (006)      MHM04       LW03     Lam+05     Cha+96
+109P/ST                  (002)   Green+97     Lam+05
+110P/Hartley3            (002)     Lam+05       LT09
+111P/HRC                 (001)     Lam+05
+112P/UN                  (002)     Lam+05       LT09
+113P/Spitaler            (001)     Lam+05
+114P/WS                  (002)     Lam+05       LT09
+115P/Maury               (001)     Lam+05
+116P/Wild4               (001)     Lam+05
+117P/HRA                 (001)     Lam+05
+118P/SL                  (001)     Lam+05
+119P/PH                  (001)     Lam+05
+120P/Mueller1            (001)     Lam+05
+121P/SH                  (001)     Lam+05
+123P/WH                  (001)     Lam+05
+124P/Mrkos               (001)     Lam+05
+125P/Spacewatch          (001)     Lam+05
+126P/IRAS                (001)     Lam+05
+128P/SH                  (001)     Lam+05
+129P/SL                  (001)     Lam+05
+130P/McNH                (001)     Lam+05
+131P/Mueller2            (001)     Lam+05
+132P/HRA                 (001)     Lam+05
+134P/KV                  (001)     Lam+05
+135P/SL                  (001)     Lam+05
+136P/Mueller3            (001)     Lam+05
+137P/SL                  (001)     Lam+05
+138P/SL                  (001)     Lam+05
+139P/VO                  (001)     Lam+05
+140P/BS                  (001)     Lam+05
+141P/Machholz2           (001)     Lam+05
+143P/KM                  (005)        J02      JSF03     Lam+05
+144P/Kushida             (001)     Lam+05
+147P/KM                  (001)     Lam+05
+148P/AL                  (001)     Lam+05
+152P/HL                  (001)     Lam+05
+154P/Brewington          (001)     Lam+05
+165P/LINEAR                       -
+166P/2001T4              (002)        J09
+166P/NEAT                (001)      Jew15
+167P/2004PY42            (001)     Bau+13
+167P/CINEOS              (005)        J09      TRC16      Jew15
+204P/Wild2               (001)      MHM04
+1172-Aneas               (002)     For+07
+1173-Anchises            (001)     For+07
+1647-Menelaus            (001)     For+07
+1871-Astyanax            (003)     For+07
+1994ES2                  (001)   Green+97
+1994EV3                  (004)     HBO+01      GHL01     Boe+02
+1994TA                   (002)       TR00       JL01
+1995DB2                  (002)   Green+97     BEN+11
+1995DC2                  (005)   Green+97
+1995FB21                 (004)   Green+97
+1995HM5                  (008)       RT99      GHL01     HBO+01     BEN+11     Bar+00       TR98
+1996KV1                  (001)     BEN+11
+1996RQ20                 (007)       RT99       JL01     HBO+01     ADS+01     BEN+11       TR98
+1996RR20                 (004)       JL01       TR00     Boe+02     BEN+11
+1996TC68                 (001)      GHL01
+1996TK66                 (004)       TR00       JL01     Dor+02     BEN+11
+1996TS66                 (008)       JL98       RT99     DAV+00       JL01       TR98     Vil+14
+1997CT29                 (004)       TR00     BEN+11     Bar+00
+1997GA45                 (001)       G+98
+1997QH4                  (004)       TR00       JL01     ADS+01     Boe+02
+1997RL13                 (001)       G+98
+1997RX9                  (001)       G+98
+1998FS144                (004)       TR03     BEN+11     Bar+00
+1998HL151                         -
+1998KS65                 (002)       TR03     BEN+11
+1998KY61                 (001)     BEN+11
+1998UR43                 (004)      GHL01     ADS+01     BEN+11
+1998WS31                 (002)     BEN+11     Pei+04
+1998WU24                 (001)       D+01
+1998WV24                 (002)       TR00     BEN+11
+1998WV31                 (002)     ADS+01     Pei+04
+1998WW31                 (001)     Ben+09
+1998WW31+B               (001)     Ben+09
+1998WX24                 (002)       TR00     BEN+11
+1998WX31                 (003)     ADS+01     BEN+11
+1998WY24                 (002)     BEN+11
+1998WZ31                 (003)     BEN+11     Pei+04
+1999CB119                (001)     Pei+04
+1999CF119                (003)     ADS+01     BEN+11
+1999CH119                (001)     BEN+11
+1999CJ119                (001)     BEN+11
+1999CL119                (002)     Pei+04     BEN+11
+1999CQ133                (001)     BEN+11
+1999CX131                (003)     BEN+11     Pei+04
+1999HJ12                 (002)     BEN+11
+1999HS11                 (003)       TR03     Pei+04     Dor+01
+1999HV11                 (001)       TR03
+1999LE31                 (002)      Jew05
+1999OD4                  (001)     BEN+11
+1999OH4                  (001)     BEN+11
+1999OJ4                  (005)     Pei+04     BEN+11     Ben+09
+1999OJ4+B                (001)     Ben+09
+1999OK4                           -
+1999RB215                         -
+1999RC215                (002)     BEN+11
+1999RT214                (001)     Ben+09
+1999RU214                         -
+1999RW215                         -
+1999RX214                (003)     Pei+04     BEN+11
+1999TR11                 (002)       TR00     BEN+11
+1999XY143                (001)     BEN+11
+2000AF255                (001)     BEN+11
+2000CE105                (002)     BEN+11
+2000CF105                (006)      TRC03     BEN+11     Ben+09
+2000CF105+B              (001)     Ben+09
+2000CG105                (002)     BEN+11
+2000CK105                (002)     BEN+11
+2000CL104                (004)     Boe+02     BEN+11     Pei+04
+2000CO105                (002)     BEN+11
+2000CP104                (002)     BEN+11
+2000FS53                 (002)       TR03     BEN+11
+2000FV53                 (001)     Pei+04
+2000FZ53                 (002)     Pei+04
+2000GM137                (001)     Duf+14
+2000GV146                (001)     BEN+11
+2000HE46                 (001)      Jew05
+2000KK4                  (003)     McB+03       TR03     BEN+11
+2000KL4                  (001)     BEN+11
+2000OP67                          -
+2000OU69                 (003)     Pei+04     BEN+11
+2000OX67                          -
+2000PD30                 (002)     BEN+11
+2000PH30                 (001)     BEN+11
+2000QL251                (001)     Ben+09
+2000QL251+B              (001)     Ben+09
+2000QN251                         -
+2000SR331                         -
+2001FL185                (001)     Ben+09
+2001FM194                (001)      TRC03
+2001KA77                 (005)     Dor+02     Pei+04    Dor+05a     Vil+14
+2001KD77                 (010)     Dor+02     Pei+04     DOR+07     BEN+11     Mom+12
+2001KG77                 (001)      TRC03
+2001KY76                 (001)     BEN+11
+2001OG109                (001)     BEN+11
+2001OK108                (001)     BEN+11
+2001QC298                (004)     BEN+11      JPH07     Ben+09     Vil+14
+2001QC298+B              (001)     Ben+09
+2001QE298                         -
+2001QR322                (001)       ST06
+2001QS322                (001)     Vil+14
+2001QW322+A              (028)     Pet+08
+2001QW322+B              (027)     Pet+08
+2001QX322                (003)      TRC03     BEN+11      JPH07
+2001UP18                          -
+2001XU254                (001)     BEN+11
+2001XZ255                (002)      Jew15      TRC03
+2002CB249                (001)     Pei+04
+2002GH32                 (002)      SS+09     Vil+14
+2002GV32                          -
+2002GW32                          -
+2002PQ152                (001)      TRC16
+2002PU170                         -
+2002VD130                         -
+2002VV130                         -
+2002XV93                 (003)      TRC16     Mom+12
+2003EL61c                         -
+2003FZ129                (001)      She10
+2003HA57                          -
+2003HX56                          -
+2003LA7                           -
+2003QA92                 (001)      RTC10
+2003QD112                (001)        J09
+2003QK91                 (001)      She10
+2003QQ91                 (001)      RTC10
+2003QR91                 (001)     Vil+14
+2003QX91                          -
+2003QY90                 (001)     Ben+09
+2003QY90+B               (001)     Ben+09
+2003SQ317                         -
+2003TH58                          -
+2003TJ58                 (001)     Ben+09
+2003TJ58+B               (001)     Ben+09
+2003UT292                (001)     Mom+12
+2003UY291                (001)      She10
+2003WN188                (001)      Jew05
+2003WU188                (001)     Vil+14
+2003YQ179                         -
+2004DA62                 (001)      Jew05
+2004OJ14                 (001)      She10
+2004PB108                (001)     Ben+09
+2004PB108+B              (001)     Ben+09
+2004PW107                         -
+2004PY42                          -
+2004QQ26                 (001)     Duf+14
+2004TT357                         -
+2004TV357                         -
+2004TX357                         -
+2004UP10                          -
+2004XR190                (001)      She10
+2005CA79                          -
+2005SE278                         -
+2005TN53                 (001)       ST06
+2005TN74                          -
+2005TO74                          -
+2006RJ103                (002)     Pei+12     Par+13
+2007NC7                  (001)     Pei+12
+2007TJ422                (001)      TRC16
+2007VH305                (005)     Per+10     For+09      TRC16     Bau+13
+2007VL305                         -
+2008JS14                 (001)     Bau+13
+2009QV38                          -
+2009YG19                 (001)      TRC16
+2010BK118                (004)      Jew15      TRC16     Bau+13
+2010BL4                  (002)      Jew15     Bau+13
+2010EK139                         -
+2010ES65                 (001)     Bau+13
+2010FH92                 (001)     Bau+13
+2010GW147                (001)     Bau+13
+2010GW64                 (001)     Bau+13
+2010JH124                (001)     Bau+13
+2010KW7                           -
+2010LG61                          -
+2010OM101                (002)      Jew15
+2010OR1                  (002)      Jew15
+2010PO58                          -
+2010TS191                (001)      Jew18
+2010TT191                (001)      Jew18
+2010WG9                  (004)      Jew15     Bau+13     Rab+13
+2011HM102                (001)     Par+13
+2011MM4                  (001)     Bau+13
+2012DR30                 (003)     Kis+13
+2012VP113                (002)       TS14
+2012YO6                  (001)      Jew15
+2013AZ60                 (001)      Jew15
+2013BL76                 (001)      Jew15
+2013BO16                 (001)       TR00
+2013CB204                         -
+2013CX217                (001)      JPH07
+2013CY197                (001)      She10
+2013EZ75                          -
+2013KY18                 (001)      Jew18
+2013LD16                 (001)      Jew15
+2013NS11                 (001)      Jew15
+2013RY98                          -
+2013ST39                 (001)     Bau+13
+2013TZ158                (004)  Bauer+03b        J09     Lam+05     Bau+13
+2013YG48                 (002)      Jew15
+2014CW14                 (001)      Jew15
+2014QO441                (001)      Jew18
+2060-Chiron              (036)    Hart+81       D+98       P+97        J02  Bauer+03b     Rom+03     DOR+07     For+13   Green+97
+2223-Sarpedon            (001)     For+07
+2357-Phereclos           (001)     For+07
+3548-Eurybates           (001)     For+07
+4035-1986WD              (002)     For+07
+4829-Sergestus           (001)     For+07
+5130-Ilioneus            (001)     For+07
+5145-Pholus              (045)        B92     Mue+92     Dav+93       D+98       RT99       W+97  Bauer+03b     DOR+07     For+09     Per+10       BB92   D98mboss     Duf+14       F+92   Green+97       TR98
+5244-Amphilochos         (001)     For+07
+5258-1989AU1             (001)     For+07
+5511-Cloanthus           (001)     For+07
+6545-1986TR6             (001)     For+07
+6998-Tithonus            (001)     For+07
+7066-Nessus              (018)       D+98       RT99  Bauer+03b   D98mboss     Duf+14       TR98
+7352-1994CO              (001)     For+07
+8405-Asbolus             (044)       W+97       BL97       D+98  Bauer+03b     ROM+02   D98mboss     Duf+14      RST07       TR98
+9030-1989UX5             (001)     For+07
+9430-Erichthonio         (001)     For+07
+9818-Eurymachos          (001)     For+07
+10199-Chariklo           (069)       D+98       JK98       RT99     MBD+99       JL01     Pei+01  Bauer+03b      DM+09     Per+10     For+09   D98mboss     For+13       TR98
+10370-Hylonome           (027)       D+98       RT99  Bauer+03b     Dor+02     ADS+06   D98mboss     Duf+14       TR98
+11089-1994CS8            (001)     For+07
+11351-Leucus             (001)     For+07
+11488-1988RM11           (002)     For+07
+11663-1997GO24           (001)     For+07
+12917-1998TG16           (002)     For+07      dot06
+12921-1998WZ5            (002)     For+07
+13463-Antiphos           (002)     For+07      dot06
+13862-1999XT160          (001)     For+07
+14707-2000CC20           (002)     For+07
+15094-Polymele           (003)     For+07      dot06
+15502-1999NV27           (003)     For+07
+15504-1999RG33           (002)      Jew05
+15535-2000AT177          (004)     For+07      dot06
+15760-Albion             (005)       JL01       TR00     HBO+01     BEN+11       R+97
+15788-1993SB             (006)      GHL01       JL01       TR00     McB+03     ADS+01     BEN+11
+15789-1993SC             (017)     Dav+97       RT99       JL98     DAV+00       JL01     BEN+11      LJ96a       R+97       TR98
+15807-1994GV9            (001)      GHL01
+15809-1994JS             (002)     BEN+11
+15810-Arawn              (015)   Green+97       RT99     BEN+11     Por+16     Bar+99       TR98
+15820-1994TB             (016)     DAV+00       JL01     ADS+01     ADS+04     ADS+06     DOR+07     Bar+99   D98mboss     Lel+13       R+97       TR98
+15836-1995DA2            (006)   Green+97     BEN+11
+15874-1996TL66           (017)      JPH07       JL98       RT99     HBO+01     DAV+00       JL01     BEN+11     DOR+07     Bar+99   D98mboss     SaS+12       TR98
+15875-1996TP66           (008)       JL98       RT99     HBO+01     DAV+00       JL01     Bar+99     Mom+12
+15883-1997CR29           (003)       JL01     Dor+01     BEN+11
+15977-1998MA11           (001)     For+07
+16684-1994JQ1            (008)   Green+97      GHL01     Boe+02       TR03     BEN+11
+17416-1988RR10           (001)     For+07
+18060-1999XJ156          (001)     For+07
+18137-2000OU30           (001)     For+07
+18268-Dardanos           (001)     For+07
+18493-Demoleon           (002)     For+07
+18940-2000QV49           (001)     For+07
+19255-1994VK8            (004)       TR00     Dor+01     BEN+11
+19299-1996SZ4            (005)       JL01       TR00     McB+03     Boe+02
+19308-1996TO66           (016)      JPH07       JL98       RT99      ORH00      GHL01     DAV+00       JL01     HBO+01      She10     Bar+99   D98mboss       TR98
+19521-Chaos              (014)     DAV+00       TR00     HBO+01     ADS+04     Dor+02     BEN+11     DOR+07     Bar+00     Vil+12
+20000-Varuna             (012)     Dor+02        H01       JS02     McB+03     DOR+07      JPH07     For+09     Per+10     Lel+13      RST07
+20108-1995QZ9            (003)      GHL01       TR00     BEN+11
+20161-1996TR66           (001)     BEN+11
+20738-1999XG191          (002)     For+07      dot06
+23549-Epicles            (001)     For+07
+23694-1997KZ3            (001)     For+07
+24233-1999XD94           (001)     For+07
+24341-2000AJ87           (001)     For+07
+24380-2000AA160          (001)     For+07
+24390-2000AD177          (002)     For+07      dot06
+24420-2000BU22           (001)     For+07
+24426-2000CR12           (001)     For+07
+24444-2000OP32           (001)     For+07
+24452-2000QU167          (001)     For+07
+24467-2000SS165          (001)     For+07
+24835-1995SM55           (010)      GHL01     HBO+01     ADS+01     McB+03     ADS+04     Dor+02     BEN+11      JPH07     DOR+07     Rab+08
+24952-1997QJ4            (004)      GHL01       JL01     ADS+01     Boe+02
+24978-1998HJ151          (002)       TR03     BEN+11
+25347-1999RQ116          (001)     For+07
+26181-1996GQ21           (009)     McB+03     Boe+02     ADS+06     Dor+03     DOR+07      TRC16
+26308-1998SM165          (009)       TR00     McB+03     ADS+04     DOR+07      JPH07     Ben+09     Lel+13
+26308-1998SM165+B        (001)     Ben+09
+26375-1999DE9            (014)       JL01     ADS+01     Dor+02     McB+03     ADS+06     Dor+03      TRC03     BEN+11     DOR+07      DM+09     Lel+13      RST07
+28958-2001CQ42           (001)     For+07
+28978-Ixion              (016)     Dor+02     HBO+04     DOR+07      DM+09     Lel+13      RST07
+29981-1999TD10           (018)     ADS+01     McB+03     Dor+02     DOR+07     CTRR00      RST07
+30698-Hippokoon          (003)     For+07
+31820-1999RT186          (001)     For+07
+31821-1999RK225          (001)     For+07
+31824-Elatus             (015)     Pei+01     ADS+04     Dor+02     DOR+07     Duf+14     Gut+01
+32430-2000RQ83           (001)     For+07
+32532-Thereus            (224)       FD03      TRC03     Bar+02  Bauer+03b     DOR+07      Jew15      DM+09     Duf+14      RST07
+32615-2001QU277          (001)     For+07
+32794-1989UE5            (001)     For+07
+32929-1995QY9            (005)      GHL01     DAV+00     Bar+99
+33001-1997CU29           (006)       TR00       JL01     Dor+01     BEN+11     Bar+00
+33128-1998BU48           (009)     ADS+04     Dor+02     ADS+06  Bauer+03b
+33340-1998VG44           (014)     HBO+01     Dor+01     McB+03     Dor+02     ADS+06     BEN+11     DOR+07      TRC16     Lel+13
+34785-2001RG87           (001)     For+07
+35671-1998SN165          (007)       JL01      GHL01     ADS+01     McB+03     For+04     Dor+01     Vil+14
+38083-Rhadamanth         (001)     Boe+02
+38084-1999HB12           (003)     BEN+11     Pei+04     Dor+01
+38628-Huya               (060)     FER+01       JL01       SR02     Boe+02     McB+03     DOR+07     Dor+01     For+13     Mom+12      RST07
+39285-2001BP75           (001)     For+07
+40314-1999KR16           (006)       JL01     ADS+06     Boe+02      JPH07     SaS+12
+42301-2001UR163          (009)     DOR+07    Dor+05a     BEN+11     Per+10     For+09
+42355-Typhon             (015)     Pei+04      TRC03     DOR+07      JPH07      DM+09     Per+10     For+09     Ben+09      RST07     SaS+12
+42355-Typhon+B           (001)     Ben+09
+43212-2000AL113          (001)     For+07
+44594-1999OX3            (034)       TR00  Bauer+03b     ADS+01     McB+03     Boe+02     Dor+02     Pei+04    Dor+05a     DOR+07     ADS+06      JPH07      She10     Per+10     For+09     Dor+01     Lel+13
+45802-2000PV29           (002)     BEN+11
+47171-Lempo              (024)     HBO+01     ADS+01     McB+03     ADS+04     Dot+03      TRC03     DOR+07     PPP+09      DM+09     Ben+09     Dor+01     Mom+12      RST07
+47171-Lempo+B            (001)     Ben+09
+47932-2000GN171          (015)     McB+03     Boe+02      TRC16     DOR+07      DM+09     Mom+12      RST07
+47967-2000SL298          (001)     For+07
+48249-2001SY345          (001)     For+07
+48252-2001TL212          (001)     For+07
+48639-1995TL8            (005)     ADS+04     Dor+02     BEN+11      She10     Lel+13
+49036-Pelion             (003)       TR00     Boe+02     Dor+02
+50000-Quaoar             (005)     For+04      TRC03      DM+09     For+13      RST07
+51359-2000SC17           (001)     For+07
+52747-1998HM151          (001)       TR03
+52872-Okyrhoe            (022)  Bauer+03b     ADS+01     Dot+03     ADS+06     DOR+07     Per+10     For+09     Dor+01     Duf+14
+52975-Cyllarus           (010)     HBO+01     ADS+04  Bauer+03b     Dor+02      TRC03     Duf+14
+53469-2000AX8            (001)     For+07
+54520-2000PJ30           (001)     BEN+11
+54598-Bienor             (016)     ADS+04     Dor+02      TRC03     Dot+03  Bauer+03b     DOR+07      DM+09     Duf+14      RST07
+55565-2002AW197          (011)    Dor+05b     For+04      TRC16      JPH07      DM+09      RST07     Vil+14
+55576-Amycus             (023)     Pei+04  Bauer+03b     For+04    Dor+05b      TRC16     DOR+07     For+09     Per+10     Duf+14
+55636-2002TX300          (009)      TRC03    Dor+05a      JPH07     Lel+13     Ort+06     Rab+08      RST07
+55637-2002UX25           (012)      JPH07     DOR+07      TRC16      DM+09     Per+10     For+13      RST07
+55638-2002VE95           (010)      TRC16     Per+10     For+09     Mom+12      RST07     BAR+06
+56968-2000SA92           (001)     For+07
+58534-Logos              (007)       JL01     HBO+01      GHL01     BEN+11     Bar+00     Ben+09
+58534-Logos+B            (001)     Ben+09
+59358-1999CL158          (001)     Dor+02
+60454-2000CH105          (002)     Pei+04     BEN+11
+60458-2000CM114          (002)      TRC03     Ben+09
+60458-2000CM114+B        (001)     Ben+09
+60558-Echeclus           (012)     Boe+02     ADS+06  Bauer+03b      TRC16        J09      DM+09     Duf+14
+60608-2000EE173          (003)     Boe+02     BEN+11      TRC03
+60620-2000FD8            (003)     Boe+02     BEN+11     Pei+04
+60621-2000FE8            (003)     Dor+02     BEN+11      TRC03
+63252-2001BL41           (011)  Bauer+03b     Dor+03     Pei+04      TRC03     Duf+14
+65150-2002CA126          (001)     For+07
+65225-2002EK44           (001)     For+07
+65407-2002RP120          (003)      Jew05
+65489-Ceto               (009)      TRC03      JPH07     Per+13     Ben+09     SaS+12
+65489-Ceto+B             (001)     Ben+09
+66452-1999OF4            (003)     Pei+04     BEN+11
+66652-Borasisi           (008)     ADS+01     McB+03     ADS+06     BEN+11     Ben+09     Dor+01     Vil+14
+66652-Borasisi+B         (001)     Ben+09
+69986-1998WW24           (003)     Dor+02     Pei+04
+69987-1998WA25           (001)     BEN+11
+69988-1998WA31           (002)     BEN+11     Pei+04
+69990-1998WU31           (001)     Pei+04
+73480-2002PN34           (013)      TRC03     DOR+07     Per+10     For+09      RST07     SaS+12
+76804-2000QE             (001)     For+07
+78799-2002XW93           (001)     Vil+12
+79360-Sila-Nunam         (016)       RT99       JL01     DAV+00     HBO+01     ADS+06     BEN+11      JPH07     Bar+00     Ben+09       TR98     Vil+12
+79360-Sila-Nunam+B       (001)     Ben+09
+79978-1999CC158          (002)     ADS+01     Dor+02
+79983-1999DF9            (001)     Dor+02
+80806-2000CM105          (002)     BEN+11     Ben+09
+82075-2000YW134          (014)     Pei+04     BEN+11    Dor+05a     DOR+07      JPH07      She10     Ben+09
+82155-2001FZ173          (009)     Pei+04      TRC03     DOR+07      JPH07
+82158-2001FP185          (008)     Pei+04    Dor+05a      TRC03      JPH07     SaS+12
+83982-Crantor            (018)     Pei+04  Bauer+03b      TRC03    Dor+05b     For+04     DOR+07      DM+09     Duf+14
+84522-2002TC302          (004)      TRC16      She10     For+13     Rab+08
+84709-2002VW120          (001)     For+07
+84719-2002VR128          (003)      TRC16     Mom+12
+84922-2003VS2            (003)      TRC16     Mom+12
+85627-1998HP151          (001)     BEN+11
+85633-1998KR65           (004)     Boe+02       TR03     BEN+11
+86047-1999OY3            (005)       TR00     Boe+02     Dor+02     BEN+11      JPH07
+86177-1999RY215          (004)     Boe+02     BEN+11     Dor+01     Vil+14
+87269-2000OO67           (003)      TRC03     BEN+11      She10
+87555-2000QB243          (006)     Pei+04     DOR+07
+88269-2001KF77           (001)      TRC03
+88611-Teharonhia         (002)     Ben+09     Vil+14
+88611-Teharonhia+B       (001)     Ben+09
+90377-Sedna              (009)     Bar+05      TRC16     For+09     Per+10      She10     Lel+13     Pal+12      RST07
+90482-Orcus              (012)     Rab+04      dB+05      TRC16     Per+10     For+09     For+13      RST07
+90568-2004GV9            (004)      TRC16      DM+09     Rab+08     Vil+12
+91133-1998HK151          (006)     HBO+01     McB+03     Dor+02     BEN+11     Dor+01
+91205-1998US43           (002)     Pei+04
+91554-1999RZ215          (001)     Boe+02
+95625-2002GX32                    -
+95626-2002GZ32           (019)    Dor+05a  Bauer+03b      TRC03     For+04     DOR+07     Duf+14      RST07
+99328-2001UY123          (001)     For+07
+105685-2000SC51          (001)     For+07
+111113-2001VK85          (001)     For+07
+118228-1996TQ66          (007)       RT99     DAV+00      GHL01       JL01     BEN+11       TR98
+118378-1999HT11                   -
+118379-1999HC12          (003)     Boe+02     BEN+11
+118698-2000OY51                   -
+118702-2000OM67          (001)      She10
+119066-2001KJ76                   -
+119067-2001KP76                   -
+119068-2001KC77          (001)      TRC03
+119070-2001KP77          (001)     BEN+11
+119315-2001SQ73          (002)      TRC03     Duf+14
+119951-2002KX14          (006)      TRC16      DM+09      RST07      RTC10     Vil+12
+119956-2002PA149                  -
+119976-2002VR130         (001)     Duf+14
+119979-2002WC19          (003)      TRC16     Ben+09     Lel+13
+120061-2003CO1           (017)      TRC03     DOR+07     Per+10     For+09     Per+13     Duf+14
+120132-2003FY128         (007)      TRC16      DM+09     Per+10     For+09      She10     SaS+12
+120178-2003OP32          (006)     Per+10     For+09     Per+13     Rab+08
+120181-2003UR292         (003)      TRC16     Vil+14
+120216-2004EW95          (006)      TRC16     Per+13     Mom+12
+120347-Salacia           (006)     Per+13     Ben+09     For+13
+120347-Salacia+B         (001)     Ben+09
+120348-2004TY364         (005)     Per+10     For+09     Lel+13      RST07
+120453-1988RE12          (001)     For+07
+121725-Aphidas           (010)  Bauer+03b     Dor+02     Pei+04
+123509-2000WK183         (001)     Ben+09
+123509-2000WK183+B       (001)     Ben+09
+124729-2001SB173         (001)     For+07
+126154-2001YH140                  -
+127546-2002XU93          (004)      Jew05      She10     SaS+12
+129772-1999HR11          (001)     Dor+01
+130391-2000JG81          (002)     BEN+11     Pei+12
+131695-2001XS254         (001)     BEN+11
+131696-2001XT254                  -
+131697-2001XH255                  -
+133067-2003FB128         (002)     Per+13
+134340-Pluto             (004)     Bur+03       JL01     bui+05
+134340-Pluto+A           (001)     Bui+10
+134340-Pluto                      -
+134340-Pluto+B           (002)     bui+05     Bui+10
+134340-Pluto+C           (001)     bui+05
+134340-Pluto+D           (001)     bui+05
+134568-1999RH215                  -
+134860-2000OJ67          (005)     Dor+02     ADS+06     BEN+11     Ben+09
+134860-2000OJ67+B        (001)     Ben+09
+135024-2001KO76                   -
+135182-2001QT322         (002)      RTC10     Vil+14
+135571-2002GG32                   -
+135742-2002PB171                  -
+136108-Haumea            (010)     Rab+06      JPH07     For+13      RST07     Tru+07
+136120-2003LG7           (001)     Pei+12
+136199-Eris              (068)      TRC16     Car+06      DM+09     Per+10     Lel+13      RST07     SaS+12
+136204-2003WL7           (005)      TRC16     Per+13     Duf+14
+136472-Makemake          (004)      TRC16     Lel+13     Lim+10      RST07
+137294-1999RE215         (003)     Boe+02     BEN+11
+137295-1999RB216         (001)     Boe+02
+138537-2000OK67          (006)     ADS+01     ADS+04     Dor+02     BEN+11     Vil+14
+143685-2003SS317                  -
+143707-2003UY117         (001)      TRC16
+143751-2003US292                  -
+144897-2004UX10          (009)     Per+10     For+09     Mom+12      RTC10
+145451-2005RM43          (006)      DM+09     Per+10     For+09     Rab+08
+145452-2005RN43          (007)      DM+09     Per+13     Vil+12
+145453-2005RR43          (007)      DM+09     Per+10     For+09     Rab+08
+145480-2005TB190         (003)      She10     Per+13     SaS+12
+145486-2005UJ438         (003)     Per+13      TRC16     Duf+14
+148209-2000CR105         (003)      TRC03     BEN+11      She10
+148780-Altjira           (002)     Ben+09     Vil+14
+148780-Altjira+B         (001)     Ben+09
+148975-2001XA255         (002)      Jew15     Bau+13
+149349-2002VA131                  -
+149560-2003QZ91          (001)     Pei+12
+150642-2001CZ31          (001)     ADS+06
+160147-2001KN76                   -
+160427-2005RL43          (001)      Jew15
+163135-2002CT22          (001)     For+07
+163216-2002EN68          (001)     For+07
+168700-2000GE147         (001)     BEN+11
+168703-2000GP183         (005)     Dor+02     BEN+11     Pei+04
+174567-Varda             (007)      TRC16     For+09     Per+10     Per+13     Vil+14
+175113-2004PF115         (001)     Mom+12
+181708-1993FW            (008)   Green+97       TR03     BEN+11     Bar+00       R+97
+181855-1998WT31          (002)     Pei+04
+181867-1999CV118         (001)     Pei+04
+181871-1999CO153         (001)     BEN+11
+181874-1999HW11          (002)     BEN+11      She10
+181902-1999RD215         (002)     Boe+02     BEN+11
+182222-2000YU1                    -
+182294-2001KU76                   -
+182397-2001QW297         (001)      She10
+182933-2002GZ31          (001)     Ben+09
+182934-2002GJ32          (002)      SS+09     Vil+14
+183964-2004DJ71                   -
+192388-1996RD29          (001)     For+07
+192929-2000AT44          (001)     For+07
+202421-2005UQ513         (002)     SNO+10     Vil+14
+208996-2003AZ84          (014)     For+04     DOR+07      TRC16      DM+09     For+09     Per+10     Mom+12     Rab+08
+225088-Gonggong          (001)     SaS+12
+229762-2007UK126         (004)     For+09     Per+10     SaS+12
+230965-2004XA192         (001)     Vil+14
+248835-2006SX368         (005)     Per+13      TRC16     Duf+14
+250112-2002KY14          (005)     Per+10     For+09      TRC16     Duf+14
+275809-2001QY297         (008)    Dor+05a     DOR+07     Ben+09     Vil+14
+275809-2001QY297+B       (001)     Ben+09
+278361-2007JJ43          (001)      She10
+281371-2008FC76          (008)     Pei+12     Per+10     For+09     Per+13      TRC16     Duf+14
+303775-2005QU182         (004)     Per+13     SaS+12
+307251-2002KW14          (003)     Per+13     Vil+14
+307261-2002MS4           (002)      TRC16     Vil+12
+307463-2002VU130         (001)     Mom+12
+307616-2003QW90          (002)      DM+09
+307982-2004PG115         (006)     Per+13
+308193-2005CB79                   -
+308933-2006SQ372         (002)     Pei+12      She10
+309139-2006XQ51          (002)      TRC16     Bau+13
+309239-2007RW10          (001)     SaS+12
+309737-2008SJ236         (005)     Per+10     For+09      TRC16     Bau+13
+309741-2008UZ6           (001)      TRC16
+310071-2010KR59          (001)     Bau+13
+315898-2008QD4           (001)      TRC16
+316431-2010TH167         (002)      TRC16     Bau+13
+328884-2010LJ109         (001)     Bau+13
+330759-2008SO218         (001)      Jew15
+332685-2009HH36          (001)     Bau+13
+336756-2010NV1           (003)      Jew15      TRC16     Bau+13
+341275-2007RG283         (001)      TRC16
+341520-Mors-Somn         (004)      SRT12
+341520-Mors-Somn+A       (001)      SRT12
+341520-Mors-Somn+B       (001)      SRT12
+342842-2008YB3           (004)      She10      TRC16      Jew15     Bau+13
+346889-Rhiphonos         (002)      TRC16     Bau+13
+349933-2009YF7           (001)      TRC16
+382004-2010RM64          (002)      TRC16     Bau+13
+385185-1993RO            (002)     HBO+01       TR00
+385191-1997RT5           (004)       G+98     Boe+02     BEN+11
+385194-1998KG62          (005)      GHL01     Boe+02     BEN+11     Dor+01
+385199-1999OE4           (004)     Pei+04     BEN+11
+385437-2003GH55          (004)      JPH07     Per+13     Vil+14
+385446-Manwe             (001)     Ben+09
+385446-Manwe+B           (001)     Ben+09
+385527-2004OK14                   -
+385571-Otrera            (001)       ST06
+385607-2005EO297         (001)      She10
+385695-2005TO74          (001)       ST06
+413666-2005VJ119         (001)     Bau+13
+416400-2003UZ117         (007)      JPH07      TRC16      DM+09     Per+10
+418993-2009MS9           (001)      Jew15
+427507-2002DH5           (001)     Pei+04
+427581-2003QB92                   -
+444030-2004NT33          (004)     Per+13     Vil+14
+444745-2007JF43                   -
+445473-2010VZ98          (001)      TRC16
+447178-2005RO43          (002)      TRC16     Duf+14
+449097-2012UT68          (001)      TRC16
+455171-1999OM4           (001)     Boe+02
+455502-2003UZ413         (008)     Per+10     For+09
+459865-2013XZ8           (001)      TRC16
+459971-2014ON6           (001)      TRC16
+463368-2012VU85          (001)      TRC16
+463663-2014HY123         (001)      Jew15
+469306-1999CD158         (005)     ADS+04     Dor+02     ADS+06     BEN+11
+469333-2000PE30          (007)     ADS+06     DOR+07     BEN+11      She10     Dor+01
+469362-2001KB77          (007)     Pei+04      TRC16
+469372-2001QF298         (012)     DOR+07     For+04     ADS+06    Dor+05a      TRC16     Mom+12
+469420-2001XP254                  -
+469438-2002GV31          (001)     Vil+14
+469505-2003FE128         (004)     Per+13
+469514-2003QA91          (001)     Vil+14
+469615-2004PT107         (002)     SNO+10     Vil+14
+469705-2005EF298         (001)     Vil+12
+469708-2005GE187                  -
+469750-2005PU21          (001)      She10
+469987-2006HJ123         (001)     Mom+12
+470308-2007JH43                   -
+470309-2007JK43          (001)     Pei+12
+470316-2007OC10          (004)     Per+13     SaS+12
+470599-2008OG19          (001)      She10
+471143-Dziewanna         (002)     Lel+13     Pal+12
+471339-2011ON45          (003)      TRC16
+474640-2004VN112         (001)      She10
+506479-2003HB57          (001)      She10
+508770-1995WY2           (002)       JL01
+508788-2000CQ114         (003)     BEN+11     Ben+09
+508788-2000CQ114+B       (001)     Ben+09
+523588-2000CN105         (004)     Pei+04      JPH07
+523591-2001QD298         (002)    Dor+05a     Vil+14
+523597-2002QX47          (001)      TRC16
+523620-2007RH283         (003)     Pei+12      TRC16
+523622-2007TG422         (001)      She10
+523676-2013UL10          (001)      TRC16
+523785-2015CM3           (001)      Jew15
+523794                   (007)     Ban+16
+523899-1997CV29          (002)       TR03     BEN+11
+523955-1998UU43          (002)     BEN+11
+523965-1998XY95          (002)     HBO+01     BEN+11
+523983-1999RY214         (002)     Pei+04
+524049-2000CQ105         (005)     BEN+11     Pei+04      TRC03      JPH07
+524217-2001RZ143         (002)      SS+09     Vil+12
+524365-2001XQ254                  -
+524366-2001XR254         (002)     Ben+09     Vil+14
+524366-2001XR254+B       (001)     Ben+09
+524460-2002GF32                   -
+524834-2003YL179         (001)      RTC10
+525462-2005EO304         (001)     Ben+09
+525462-2005EO304+B       (001)     Ben+09
+525815-2005SD278         (001)      She10
+525816-2005SF278                  -
+527328-2007TK422         (001)      TRC16
+527443-2007UM126         (007)     For+09     Per+10     Pei+12      TRC16
+527603-2007VJ305         (001)      She10
+527604                   (001)     Par+13
+528219-2008KV42          (001)      She10
+530664                   (001)      Jew18
+530930                   (001)      Jew18
+#EOF-- 
+(c) Hainaut 2012 -  Updated on Wed 15 Apr 19:16:26 CEST 2020
+---
+You may use the content of these pages, including in publications of
+any type, provided you make reference to the original paper 
+       Hainaut, Boehnhardt & Protopapa (2012) A&A, 546, L115
+and/or point to the online version at http://www.eso.org/~ohainaut/MBOSS 
+following the Creative Commons Attribution 3.0 Unported License,
+http://creativecommons.org/licenses/by/3.0/

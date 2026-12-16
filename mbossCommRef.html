@@ -1,0 +1,1441 @@
+<html>
+<head>
+<style type="text/css">
+body {color:black;}
+
+a:link {color:#886666;text-decoration:none;}    /* unvisited link */
+a:visited {color:#aa8888;text-decoration:none;} /* visited link */
+a:hover {color:#ff3333;text-decoration:none;}   /* mouse over link */
+a:active {color:#ff0000;text-decoration:none;}  /* selected link */
+
+a.box:link,a.box:visited
+{
+display:block;
+font-weight:bold;
+color:#FFFFFF;
+background-color:#ccccaa;
+width:120px;
+text-align:left;
+text-decoration:none;
+}
+a.box:hover,a.box:active{background-color:#aaaa11;}
+
+td{background-color:#eeeedd;color:black;vertical-align:top}
+td.menu{background-color:#ccccaa;color:white;}
+th{background-color:#ccccaa;color:black;text-align:left;}
+</style>
+
+<meta name="description" content="MBOSS colour database." />
+<meta name="author" content="ohainaut@eso.org" />
+<meta name="page-topic" content="Astronomy" />
+<meta name="keywords" content="TNO, Transneptunian Objects, KBO, Kuiber Belt, Comets, Centaurs, Plutinos, photometry, colours, spectral gradient, statistics, Olivier Hainaut, Hermann Boehnhardt, Silvia Protopapa"/>
+<title>MBOSS-2</title>
+</head>
+
+
+<body bgcolor="#000000">
+<font face="ARIAL">
+
+<center>
+<table width=960 border=0 cellpadding=0 cellspacing=0>
+<tr><td background="banner.jpg" align="right" ><font color="white">
+<h1>Minor Bodies in the Outer Solar System: </h1>
+<h2>Magnitudes and Colours</h2>
+O.R. Hainaut, ESO, H. Boehnhardt, MPS, and S. Protopapa, UMd
+<tr><td><!--- main page--->
+
+<table width=100% border=0 cellpadding=10 cellspacing=0>
+<tr>
+<!---===== MENU ====--->
+<td class="menu" width="120"  valign="top"><!--- This is the menu--->
+<a class="box" href="index.html">MBOSS Home</a>
+<a class="box"  href="mbossTables.html">Tables</a>
+<a class="box"  href="mbossPlots.html">Plots</a>
+<a class="box"  href="mbossCredits.html">Credits</a>
+
+
+</td>
+<!---===== MAIN ====--->
+<td bgcolor="#eeeedd"><!--- This is the main text --->
+<!---......................................................................--->
+<h2>Comments references</h2>
+<p>For each object, the table lists the references used for the
+comments in the database, and links to the BibTeX entry, which in
+turns links to ADS.  <p> 
+<table><td><b>Object<td><b>Count<td><b>References
+<tr><td><td><td>
+<tr><td>C/1983H1-IA<td>-<td>
+<tr><td>C/1983J1-SS<td>-<td>
+<tr><td>C/1984K1-Shoemak<td>-<td>
+<tr><td>C/1984U1-Shoemak<td>-<td>
+<tr><td>C/1986P1-Wilson<td>-<td>
+<tr><td>C/1987A1-Levy<td>-<td>
+<tr><td>C/1987H1-Shoemak<td>-<td>
+<tr><td>C/1988B1-Shoemak<td>-<td>
+<tr><td>C/1988C1-MP<td>-<td>
+<tr><td>C/1995O1-HB<td>-<td>
+<tr><td>C/1996B2-Hyakuta<td>-<td>
+<tr><td>C/1999J2<td>-<td>
+<tr><td>C/1999S4-LINEAR<td>-<td>
+<tr><td>C/2000B4<td>-<td>
+<tr><td>C/2001G1<td>-<td>
+<tr><td>C/2001M10<td>-<td>
+<tr><td>C/2001M10-NEAT<td>.<td>
+<a href="mbossRef.bib.html#J09">J09</a>
+<tr><td>C/2001O1<td>-<td>
+<tr><td>C/2001OG108-LONE<td>-<td>
+<tr><td>C/2001Q1<td>-<td>
+<tr><td>C/2002CE10-LINEA<td>-<td>
+<tr><td>C/2002VQ94-LINEA<td>-<td>
+<tr><td>C/2003A2<td>-<td>
+<tr><td>C/2003A2-Gleason<td>-<td>
+<tr><td>C/2004D1-NEAT<td>-<td>
+<tr><td>C/2006S3-Loneos<td>-<td>
+<tr><td>C/2007D1-LINEAR<td>-<td>
+<tr><td>C/2008S3-Boattin<td>-<td>
+<tr><td>C/2009T1-McNaugh<td>-<td>
+<tr><td>C/2010D4-WISE<td>-<td>
+<tr><td>C/2010DG56-WISE<td>-<td>
+<tr><td>C/2010KW7<td>-<td>
+<tr><td>C/2010L3-Catalin<td>-<td>
+<tr><td>C/2010U3-Boattin<td>-<td>
+<tr><td>C/2011KP36<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>C/2011P2-PANSTAR<td>-<td>
+<tr><td>C/2011Q1-PANSTAR<td>-<td>
+<tr><td>C/2012A1-PANSTAR<td>-<td>
+<tr><td>C/2012E1-Hill<td>-<td>
+<tr><td>C/2012K8-Lemmon<td>-<td>
+<tr><td>C/2012LP26-Palom<td>-<td>
+<tr><td>C/2012Q1-Kowalsk<td>-<td>
+<tr><td>C/2013C2<td>-<td>
+<tr><td>C/2013E1-McNaugh<td>-<td>
+<tr><td>C/2013H2-Boattin<td>-<td>
+<tr><td>C/2013P3-Palomar<td>-<td>
+<tr><td>C/2013P4<td>-<td>
+<tr><td>C/2014AA52-CATAL<td>-<td>
+<tr><td>C/2014B1-Schwarz<td>-<td>
+<tr><td>C/2014R1-Borisov<td>-<td>
+<tr><td>C/2014W6-Catalin<td>-<td>
+<tr><td>C/2014XB8-PANSTA<td>-<td>
+<tr><td>C/2015B1-PANSTAR<td>-<td>
+<tr><td>Nereid<td>-<td>
+<tr><td>P/1991L3-Levy<td>-<td>
+<tr><td>P/1993W1-Mueller<td>-<td>
+<tr><td>P/1994A1-Kushida<td>-<td>
+<tr><td>P/1994J3-Shoemak<td>-<td>
+<tr><td>P/1995A1-Jedicke<td>-<td>
+<tr><td>P/1996A1-Jedicke<td>-<td>
+<tr><td>P/1997C1-Gehrels<td>-<td>
+<tr><td>P/1997G1-Montani<td>-<td>
+<tr><td>P/1997V1-Larsen<td>-<td>
+<tr><td>P/1998S1-LM<td>-<td>
+<tr><td>P/1999D1-Hermann<td>-<td>
+<tr><td>P/1999RO28-LONEO<td>-<td>
+<tr><td>P/2004A1<td>-<td>
+<tr><td>P/2004A1-Loneos<td>.<td>
+<a href="mbossRef.bib.html#J09">J09</a>
+<tr><td>P/2005S2-Skiff<td>.<td>
+<a href="mbossRef.bib.html#J09">J09</a>
+<tr><td>P/2005T3-Read<td>.<td>
+<a href="mbossRef.bib.html#J09">J09</a>
+<tr><td>P/2011S1-Gibbs<td>-<td>
+<tr><td>Phoebe<td>.<td>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<tr><td>Sycorax<td>.<td>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<tr><td>1P/Halley<td>-<td>
+<tr><td>2P/Encke<td>-<td>
+<tr><td>4P/Faye<td>-<td>
+<tr><td>6P/dArrest<td>-<td>
+<tr><td>7P/PW<td>-<td>
+<tr><td>8P/Tuttle<td>-<td>
+<tr><td>9P/Tempel1<td>-<td>
+<tr><td>10P/Tempel2<td>-<td>
+<tr><td>14P/Wolf<td>-<td>
+<tr><td>15P/Finlay<td>-<td>
+<tr><td>16P/Brooks2<td>-<td>
+<tr><td>17P/Holmes<td>-<td>
+<tr><td>19P/Borrelly<td>-<td>
+<tr><td>21P/GZ<td>-<td>
+<tr><td>22P/Kopff<td>-<td>
+<tr><td>24P/Schaumasse<td>-<td>
+<tr><td>26P/GS<td>-<td>
+<tr><td>28P/Neujmin1<td>-<td>
+<tr><td>30P/Reinmuth1<td>-<td>
+<tr><td>31P/SW2<td>-<td>
+<tr><td>32P/ComasSola<td>-<td>
+<tr><td>33P/Daniel<td>-<td>
+<tr><td>36P/Whipple<td>-<td>
+<tr><td>37P/Forbes<td>-<td>
+<tr><td>39P/Oterma<td>.<td>
+<a href="mbossRef.bib.html#J09">J09</a>
+<tr><td>40P/Vaisala1<td>-<td>
+<tr><td>41P/TG<td>-<td>
+<tr><td>42P/Neujmin3<td>-<td>
+<tr><td>43P/WH<td>-<td>
+<tr><td>44P/Reinmuth2<td>-<td>
+<tr><td>45P/HMP<td>-<td>
+<tr><td>46P/Wirtanen<td>-<td>
+<tr><td>47P/AJ<td>-<td>
+<tr><td>48P/Johnson<td>-<td>
+<tr><td>49P/AR<td>-<td>
+<tr><td>50P/Arend<td>-<td>
+<tr><td>51P/Harrington<td>-<td>
+<tr><td>52P/HA<td>-<td>
+<tr><td>53P/VanBiesbroec<td>-<td>
+<tr><td>55P/TT<td>-<td>
+<tr><td>56P/SB<td>-<td>
+<tr><td>57P/dTND<td>-<td>
+<tr><td>58P/JN<td>-<td>
+<tr><td>59P/KK<td>-<td>
+<tr><td>60P/Tsuchinshan2<td>-<td>
+<tr><td>61P/SS<td>-<td>
+<tr><td>62P/Tsuchinshan1<td>-<td>
+<tr><td>63P/Wild1<td>-<td>
+<tr><td>64P/SG<td>-<td>
+<tr><td>65P/Gunn<td>-<td>
+<tr><td>67P/CG<td>-<td>
+<tr><td>68P/Klemola<td>-<td>
+<tr><td>69P/Taylor<td>-<td>
+<tr><td>70P/Kojima<td>-<td>
+<tr><td>71P/Clark<td>-<td>
+<tr><td>72P/DF<td>-<td>
+<tr><td>73P/SW3<td>-<td>
+<tr><td>73P/SW3C<td>-<td>
+<tr><td>74P/SC<td>-<td>
+<tr><td>75P/Kohoutek<td>-<td>
+<tr><td>76P/WKI<td>-<td>
+<tr><td>77P/Longmore<td>-<td>
+<tr><td>78P/Gehrels2<td>-<td>
+<tr><td>79P/dTH<td>-<td>
+<tr><td>81P/Wild2<td>-<td>
+<tr><td>82P/Gehrels3<td>-<td>
+<tr><td>84P/Giclas<td>-<td>
+<tr><td>86P/Wild3<td>-<td>
+<tr><td>87P/Bus<td>-<td>
+<tr><td>88P/Howell<td>-<td>
+<tr><td>89P/Russell2<td>-<td>
+<tr><td>90P/Gehrels1<td>-<td>
+<tr><td>91P/Russell3<td>-<td>
+<tr><td>92P/Sanguin<td>-<td>
+<tr><td>93P/HL<td>-<td>
+<tr><td>94P/Russell4<td>-<td>
+<tr><td>96P/Machholz1<td>-<td>
+<tr><td>97P/MB<td>-<td>
+<tr><td>98P/Takamizawa<td>-<td>
+<tr><td>99P/Kowal1<td>-<td>
+<tr><td>100P/Hartley1<td>-<td>
+<tr><td>101P/Chernykh<td>-<td>
+<tr><td>103P/Hartley2<td>-<td>
+<tr><td>104P/Kowal2<td>-<td>
+<tr><td>105P/SB<td>-<td>
+<tr><td>106P/Schuster<td>-<td>
+<tr><td>107P/WH<td>-<td>
+<tr><td>109P/ST<td>-<td>
+<tr><td>110P/Hartley3<td>-<td>
+<tr><td>111P/HRC<td>-<td>
+<tr><td>112P/UN<td>-<td>
+<tr><td>113P/Spitaler<td>-<td>
+<tr><td>114P/WS<td>-<td>
+<tr><td>115P/Maury<td>-<td>
+<tr><td>116P/Wild4<td>-<td>
+<tr><td>117P/HRA<td>-<td>
+<tr><td>118P/SL<td>-<td>
+<tr><td>119P/PH<td>-<td>
+<tr><td>120P/Mueller1<td>-<td>
+<tr><td>121P/SH<td>-<td>
+<tr><td>123P/WH<td>-<td>
+<tr><td>124P/Mrkos<td>-<td>
+<tr><td>125P/Spacewatch<td>-<td>
+<tr><td>126P/IRAS<td>-<td>
+<tr><td>128P/SH<td>-<td>
+<tr><td>129P/SL<td>-<td>
+<tr><td>130P/McNH<td>-<td>
+<tr><td>131P/Mueller2<td>-<td>
+<tr><td>132P/HRA<td>-<td>
+<tr><td>134P/KV<td>-<td>
+<tr><td>135P/SL<td>-<td>
+<tr><td>136P/Mueller3<td>-<td>
+<tr><td>137P/SL<td>-<td>
+<tr><td>138P/SL<td>-<td>
+<tr><td>139P/VO<td>-<td>
+<tr><td>140P/BS<td>-<td>
+<tr><td>141P/Machholz2<td>-<td>
+<tr><td>143P/KM<td>-<td>
+<tr><td>144P/Kushida<td>-<td>
+<tr><td>147P/KM<td>-<td>
+<tr><td>148P/AL<td>-<td>
+<tr><td>152P/HL<td>-<td>
+<tr><td>154P/Brewington<td>-<td>
+<tr><td>165P/LINEAR<td>.<td>
+<a href="mbossRef.bib.html#J09">J09</a>
+<a href="mbossRef.bib.html#KB00">KB00</a>
+<tr><td>166P/2001T4<td>.<td>
+<a href="mbossRef.bib.html#J09">J09</a>
+<tr><td>166P/NEAT<td>-<td>
+<tr><td>167P/2004PY42<td>-<td>
+<tr><td>167P/CINEOS<td>-<td>
+<tr><td>204P/Wild2<td>-<td>
+<tr><td>1172-Aneas<td>-<td>
+<tr><td>1173-Anchises<td>-<td>
+<tr><td>1647-Menelaus<td>-<td>
+<tr><td>1871-Astyanax<td>-<td>
+<tr><td>1994ES2<td>-<td>
+<tr><td>1994EV3<td>-<td>
+<tr><td>1994TA<td>-<td>
+<tr><td>1995DB2<td>-<td>
+<tr><td>1995DC2<td>-<td>
+<tr><td>1995FB21<td>-<td>
+<tr><td>1995HM5<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1996KV1<td>-<td>
+<tr><td>1996RQ20<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>1996RR20<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1996TC68<td>-<td>
+<tr><td>1996TK66<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1996TS66<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>1997CT29<td>-<td>
+<tr><td>1997GA45<td>-<td>
+<tr><td>1997QH4<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1997RL13<td>-<td>
+<tr><td>1997RX9<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>1998FS144<td>-<td>
+<tr><td>1998HL151<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>1998KS65<td>-<td>
+<tr><td>1998KY61<td>-<td>
+<tr><td>1998UR43<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1998WS31<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1998WU24<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1998WV24<td>-<td>
+<tr><td>1998WV31<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1998WW31<td>-<td>
+<tr><td>1998WW31+B<td>-<td>
+<tr><td>1998WX24<td>-<td>
+<tr><td>1998WX31<td>-<td>
+<tr><td>1998WY24<td>-<td>
+<tr><td>1998WZ31<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1999CB119<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1999CF119<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1999CH119<td>-<td>
+<tr><td>1999CJ119<td>-<td>
+<tr><td>1999CL119<td>-<td>
+<tr><td>1999CQ133<td>-<td>
+<tr><td>1999CX131<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1999HJ12<td>-<td>
+<tr><td>1999HS11<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1999HV11<td>-<td>
+<tr><td>1999LE31<td>-<td>
+<tr><td>1999OD4<td>-<td>
+<tr><td>1999OH4<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>1999OJ4<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1999OJ4+B<td>-<td>
+<tr><td>1999OK4<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>1999RB215<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>1999RC215<td>-<td>
+<tr><td>1999RT214<td>-<td>
+<tr><td>1999RU214<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>1999RW215<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>1999RX214<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>1999TR11<td>-<td>
+<tr><td>1999XY143<td>-<td>
+<tr><td>2000AF255<td>-<td>
+<tr><td>2000CE105<td>-<td>
+<tr><td>2000CF105<td>-<td>
+<tr><td>2000CF105+B<td>-<td>
+<tr><td>2000CG105<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<tr><td>2000CK105<td>-<td>
+<tr><td>2000CL104<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>2000CO105<td>-<td>
+<tr><td>2000CP104<td>-<td>
+<tr><td>2000FS53<td>-<td>
+<tr><td>2000FV53<td>-<td>
+<tr><td>2000FZ53<td>-<td>
+<tr><td>2000GM137<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>2000GV146<td>-<td>
+<tr><td>2000HE46<td>-<td>
+<tr><td>2000KK4<td>-<td>
+<tr><td>2000KL4<td>-<td>
+<tr><td>2000OP67<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2000OU69<td>-<td>
+<tr><td>2000OX67<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>2000PD30<td>-<td>
+<tr><td>2000PH30<td>-<td>
+<tr><td>2000QL251<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2000QL251+B<td>-<td>
+<tr><td>2000QN251<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2000SR331<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2001FL185<td>-<td>
+<tr><td>2001FM194<td>-<td>
+<tr><td>2001KA77<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>2001KD77<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>2001KG77<td>-<td>
+<tr><td>2001KY76<td>-<td>
+<tr><td>2001OG109<td>-<td>
+<tr><td>2001OK108<td>-<td>
+<tr><td>2001QC298<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>2001QC298+B<td>-<td>
+<tr><td>2001QE298<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2001QR322<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<a href="mbossRef.bib.html#ST06">ST06</a>
+<tr><td>2001QS322<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>2001QW322+A<td>-<td>
+<tr><td>2001QW322+B<td>-<td>
+<tr><td>2001QX322<td>-<td>
+<tr><td>2001UP18<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2001XU254<td>-<td>
+<tr><td>2001XZ255<td>-<td>
+<tr><td>2002CB249<td>-<td>
+<tr><td>2002GH32<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>2002GV32<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>2002GW32<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2002PQ152<td>-<td>
+<tr><td>2002PU170<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2002VD130<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2002VV130<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2002XV93<td>.<td>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>2003EL61c<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>2003FZ129<td>-<td>
+<tr><td>2003HA57<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>2003HX56<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>2003LA7<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2003QA92<td>-<td>
+<tr><td>2003QD112<td>.<td>
+<a href="mbossRef.bib.html#J09">J09</a>
+<tr><td>2003QK91<td>-<td>
+<tr><td>2003QQ91<td>-<td>
+<tr><td>2003QR91<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>2003QX91<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2003QY90<td>-<td>
+<tr><td>2003QY90+B<td>-<td>
+<tr><td>2003SQ317<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<tr><td>2003TH58<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<tr><td>2003TJ58<td>-<td>
+<tr><td>2003TJ58+B<td>-<td>
+<tr><td>2003UT292<td>.<td>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>2003UY291<td>.<td>
+<a href="mbossRef.bib.html#S10">S10</a>
+<a href="mbossRef.bib.html#She10">She10</a>
+<tr><td>2003WN188<td>-<td>
+<tr><td>2003WU188<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>2003YQ179<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2004DA62<td>-<td>
+<tr><td>2004OJ14<td>-<td>
+<tr><td>2004PB108<td>-<td>
+<tr><td>2004PB108+B<td>-<td>
+<tr><td>2004PW107<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2004PY42<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<a href="mbossRef.bib.html#J09">J09</a>
+<tr><td>2004QQ26<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>2004TT357<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2004TV357<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2004TX357<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2004UP10<td>.<td>
+<a href="mbossRef.bib.html#ST06">ST06</a>
+<tr><td>2004XR190<td>-<td>
+<tr><td>2005CA79<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2005SE278<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2005TN53<td>.<td>
+<a href="mbossRef.bib.html#ST06">ST06</a>
+<tr><td>2005TN74<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2005TO74<td>.<td>
+<a href="mbossRef.bib.html#ST06">ST06</a>
+<tr><td>2006RJ103<td>-<td>
+<tr><td>2007NC7<td>-<td>
+<tr><td>2007TJ422<td>-<td>
+<tr><td>2007VH305<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2007VL305<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2008JS14<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2009QV38<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2009YG19<td>-<td>
+<tr><td>2010BK118<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010BL4<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010EK139<td>.<td>
+<a href="mbossRef.bib.html#Pal+12,">Pal+12,</a>
+<tr><td>2010ES65<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010FH92<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010GW147<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010GW64<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010JH124<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010KW7<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010LG61<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010OM101<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010OR1<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010PO58<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2010TS191<td>-<td>
+<tr><td>2010TT191<td>-<td>
+<tr><td>2010WG9<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2011HM102<td>-<td>
+<tr><td>2011MM4<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2012DR30<td>.<td>
+<a href="mbossRef.bib.html#Kis+13">Kis+13</a>
+<tr><td>2012VP113<td>-<td>
+<tr><td>2012YO6<td>-<td>
+<tr><td>2013AZ60<td>-<td>
+<tr><td>2013BL76<td>-<td>
+<tr><td>2013BO16<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2013CB204<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2013CX217<td>-<td>
+<tr><td>2013CY197<td>-<td>
+<tr><td>2013EZ75<td>.<td>
+<a href="mbossRef.bib.html#Br+05">Br+05</a>
+<tr><td>2013KY18<td>-<td>
+<tr><td>2013LD16<td>-<td>
+<tr><td>2013NS11<td>-<td>
+<tr><td>2013RY98<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>2013ST39<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>2013TZ158<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<a href="mbossRef.bib.html#J09">J09</a>
+<tr><td>2013YG48<td>-<td>
+<tr><td>2014CW14<td>-<td>
+<tr><td>2014QO441<td>-<td>
+<tr><td>2060-Chiron<td>.<td>
+<a href="mbossRef.bib.html#For+13">For+13</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Mee+09">Mee+09</a>
+<a href="mbossRef.bib.html#Rom+03">Rom+03</a>
+<tr><td>2223-Sarpedon<td>-<td>
+<tr><td>2357-Phereclos<td>-<td>
+<tr><td>3548-Eurybates<td>-<td>
+<tr><td>4035-1986WD<td>-<td>
+<tr><td>4829-Sergestus<td>-<td>
+<tr><td>5130-Ilioneus<td>-<td>
+<tr><td>5145-Pholus<td>.<td>
+<a href="mbossRef.bib.html#Cru+98">Cru+98</a>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>5244-Amphilochos<td>-<td>
+<tr><td>5258-1989AU1<td>-<td>
+<tr><td>5511-Cloanthus<td>-<td>
+<tr><td>6545-1986TR6<td>-<td>
+<tr><td>6998-Tithonus<td>-<td>
+<tr><td>7066-Nessus<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>7352-1994CO<td>-<td>
+<tr><td>8405-Asbolus<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Ker+00">Ker+00</a>
+<tr><td>9030-1989UX5<td>-<td>
+<tr><td>9430-Erichthonio<td>-<td>
+<tr><td>9818-Eurymachos<td>-<td>
+<tr><td>10199-Chariklo<td>.<td>
+<a href="mbossRef.bib.html#For+13">For+13</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Gui+09">Gui+09</a>
+<tr><td>10370-Hylonome<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>11089-1994CS8<td>-<td>
+<tr><td>11351-Leucus<td>-<td>
+<tr><td>11488-1988RM11<td>-<td>
+<tr><td>11663-1997GO24<td>-<td>
+<tr><td>12917-1998TG16<td>-<td>
+<tr><td>12921-1998WZ5<td>-<td>
+<tr><td>13463-Antiphos<td>-<td>
+<tr><td>13862-1999XT160<td>-<td>
+<tr><td>14707-2000CC20<td>-<td>
+<tr><td>15094-Polymele<td>-<td>
+<tr><td>15502-1999NV27<td>-<td>
+<tr><td>15504-1999RG33<td>-<td>
+<tr><td>15535-2000AT177<td>-<td>
+<tr><td>15760-Albion<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<tr><td>15788-1993SB<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>15789-1993SC<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#JL01">JL01</a>
+<tr><td>15807-1994GV9<td>-<td>
+<tr><td>15809-1994JS<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>15810-Arawn<td>.<td>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<tr><td>15820-1994TB<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<tr><td>15836-1995DA2<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>15874-1996TL66<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>15875-1996TP66<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>15883-1997CR29<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>15977-1998MA11<td>-<td>
+<tr><td>16684-1994JQ1<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>17416-1988RR10<td>-<td>
+<tr><td>18060-1999XJ156<td>-<td>
+<tr><td>18137-2000OU30<td>-<td>
+<tr><td>18268-Dardanos<td>-<td>
+<tr><td>18493-Demoleon<td>-<td>
+<tr><td>18940-2000QV49<td>-<td>
+<tr><td>19255-1994VK8<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>19299-1996SZ4<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>19308-1996TO66<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>19521-Chaos<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#Vil+12">Vil+12</a>
+<tr><td>20000-Varuna<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>20108-1995QZ9<td>-<td>
+<tr><td>20161-1996TR66<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>20738-1999XG191<td>-<td>
+<tr><td>23549-Epicles<td>-<td>
+<tr><td>23694-1997KZ3<td>-<td>
+<tr><td>24233-1999XD94<td>-<td>
+<tr><td>24341-2000AJ87<td>-<td>
+<tr><td>24380-2000AA160<td>-<td>
+<tr><td>24390-2000AD177<td>-<td>
+<tr><td>24420-2000BU22<td>-<td>
+<tr><td>24426-2000CR12<td>-<td>
+<tr><td>24444-2000OP32<td>-<td>
+<tr><td>24452-2000QU167<td>-<td>
+<tr><td>24467-2000SS165<td>-<td>
+<tr><td>24835-1995SM55<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#Rab+08">Rab+08</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>24952-1997QJ4<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>24978-1998HJ151<td>-<td>
+<tr><td>25347-1999RQ116<td>-<td>
+<tr><td>26181-1996GQ21<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>26308-1998SM165<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>26308-1998SM165+B<td>-<td>
+<tr><td>26375-1999DE9<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>28958-2001CQ42<td>-<td>
+<tr><td>28978-Ixion<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<tr><td>29981-1999TD10<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>30698-Hippokoon<td>-<td>
+<tr><td>31820-1999RT186<td>-<td>
+<tr><td>31821-1999RK225<td>-<td>
+<tr><td>31824-Elatus<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>32430-2000RQ83<td>-<td>
+<tr><td>32532-Thereus<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>32615-2001QU277<td>-<td>
+<tr><td>32794-1989UE5<td>-<td>
+<tr><td>32929-1995QY9<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>33001-1997CU29<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>33128-1998BU48<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>33340-1998VG44<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<tr><td>34785-2001RG87<td>-<td>
+<tr><td>35671-1998SN165<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>38083-Rhadamanth<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<tr><td>38084-1999HB12<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>38628-Huya<td>.<td>
+<a href="mbossRef.bib.html#For+13">For+13</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>39285-2001BP75<td>-<td>
+<tr><td>40314-1999KR16<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>42301-2001UR163<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>42355-Typhon<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>42355-Typhon+B<td>-<td>
+<tr><td>43212-2000AL113<td>-<td>
+<tr><td>44594-1999OX3<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>45802-2000PV29<td>-<td>
+<tr><td>47171-Lempo<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#PPP+09">PPP+09</a>
+<tr><td>47171-Lempo+B<td>-<td>
+<tr><td>47932-2000GN171<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>47967-2000SL298<td>-<td>
+<tr><td>48249-2001SY345<td>-<td>
+<tr><td>48252-2001TL212<td>-<td>
+<tr><td>48639-1995TL8<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<tr><td>49036-Pelion<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>50000-Quaoar<td>.<td>
+<a href="mbossRef.bib.html#DOCM+09">DOCM+09</a>
+<a href="mbossRef.bib.html#For+13">For+13</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>51359-2000SC17<td>-<td>
+<tr><td>52747-1998HM151<td>-<td>
+<tr><td>52872-Okyrhoe<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>52975-Cyllarus<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>53469-2000AX8<td>-<td>
+<tr><td>54520-2000PJ30<td>-<td>
+<tr><td>54598-Bienor<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>55565-2002AW197<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>55576-Amycus<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>55636-2002TX300<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<a href="mbossRef.bib.html#Lic+06">Lic+06</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#Rab+08">Rab+08</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>55637-2002UX25<td>.<td>
+<a href="mbossRef.bib.html#For+13">For+13</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>55638-2002VE95<td>.<td>
+<a href="mbossRef.bib.html#BAR+06">BAR+06</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>56968-2000SA92<td>-<td>
+<tr><td>58534-Logos<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<tr><td>58534-Logos+B<td>-<td>
+<tr><td>59358-1999CL158<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>60454-2000CH105<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>60458-2000CM114<td>-<td>
+<tr><td>60458-2000CM114+B<td>-<td>
+<tr><td>60558-Echeclus<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#J09">J09</a>
+<tr><td>60608-2000EE173<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>60620-2000FD8<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>60621-2000FE8<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>63252-2001BL41<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>65150-2002CA126<td>-<td>
+<tr><td>65225-2002EK44<td>-<td>
+<tr><td>65407-2002RP120<td>-<td>
+<tr><td>65489-Ceto<td>.<td>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>65489-Ceto+B<td>-<td>
+<tr><td>66452-1999OF4<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>66652-Borasisi<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>66652-Borasisi+B<td>-<td>
+<tr><td>69986-1998WW24<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>69987-1998WA25<td>-<td>
+<tr><td>69988-1998WA31<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>69990-1998WU31<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>73480-2002PN34<td>.<td>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>76804-2000QE<td>-<td>
+<tr><td>78799-2002XW93<td>.<td>
+<a href="mbossRef.bib.html#Vil+12">Vil+12</a>
+<tr><td>79360-Sila-Nunam<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#Vil+12">Vil+12</a>
+<tr><td>79360-Sila-Nunam+B<td>-<td>
+<tr><td>79978-1999CC158<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>79983-1999DF9<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>80806-2000CM105<td>-<td>
+<tr><td>82075-2000YW134<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>82155-2001FZ173<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>82158-2001FP185<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>83982-Crantor<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>84522-2002TC302<td>.<td>
+<a href="mbossRef.bib.html#For+13">For+13</a>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#Rab+08">Rab+08</a>
+<tr><td>84709-2002VW120<td>-<td>
+<tr><td>84719-2002VR128<td>.<td>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>84922-2003VS2<td>.<td>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>85627-1998HP151<td>-<td>
+<tr><td>85633-1998KR65<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>86047-1999OY3<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<tr><td>86177-1999RY215<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>87269-2000OO67<td>-<td>
+<tr><td>87555-2000QB243<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>88269-2001KF77<td>-<td>
+<tr><td>88611-Teharonhia<td>.<td>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>88611-Teharonhia+B<td>-<td>
+<tr><td>90377-Sedna<td>.<td>
+<a href="mbossRef.bib.html#BAR+05">BAR+05</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#Pal+12,">Pal+12,</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>90482-Orcus<td>.<td>
+<a href="mbossRef.bib.html#For+13">For+13</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<tr><td>90568-2004GV9<td>.<td>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#Rab+08">Rab+08</a>
+<a href="mbossRef.bib.html#Vil+12">Vil+12</a>
+<tr><td>91133-1998HK151<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>91205-1998US43<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>91554-1999RZ215<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>95625-2002GX32<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>95626-2002GZ32<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>99328-2001UY123<td>-<td>
+<tr><td>105685-2000SC51<td>-<td>
+<tr><td>111113-2001VK85<td>-<td>
+<tr><td>118228-1996TQ66<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>118378-1999HT11<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>118379-1999HC12<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>118698-2000OY51<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>118702-2000OM67<td>-<td>
+<tr><td>119066-2001KJ76<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>119067-2001KP76<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>119068-2001KC77<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>119070-2001KP77<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>119315-2001SQ73<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>119951-2002KX14<td>.<td>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#Vil+12">Vil+12</a>
+<tr><td>119956-2002PA149<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>119976-2002VR130<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>119979-2002WC19<td>.<td>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>120061-2003CO1<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>120132-2003FY128<td>.<td>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>120178-2003OP32<td>.<td>
+<a href="mbossRef.bib.html#Rab+08">Rab+08</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>120181-2003UR292<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>120216-2004EW95<td>.<td>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>120347-Salacia<td>.<td>
+<a href="mbossRef.bib.html#For+13">For+13</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<tr><td>120347-Salacia+B<td>-<td>
+<tr><td>120348-2004TY364<td>.<td>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<tr><td>120453-1988RE12<td>-<td>
+<tr><td>121725-Aphidas<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>123509-2000WK183<td>-<td>
+<tr><td>123509-2000WK183+B<td>-<td>
+<tr><td>124729-2001SB173<td>-<td>
+<tr><td>126154-2001YH140<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>127546-2002XU93<td>.<td>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>129772-1999HR11<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>130391-2000JG81<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>131695-2001XS254<td>-<td>
+<tr><td>131696-2001XT254<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>131697-2001XH255<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>133067-2003FB128<td>-<td>
+<tr><td>134340-Pluto<td>-<td>
+<tr><td>134340-Pluto+A<td>.<td>
+<a href="mbossRef.bib.html#Bui+10">Bui+10</a>
+<a href="mbossRef.bib.html#Bui+92">Bui+92</a>
+<tr><td>134340-Pluto<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>134340-Pluto+B<td>.<td>
+<a href="mbossRef.bib.html#Bui+92">Bui+92</a>
+<tr><td>134340-Pluto+C<td>-<td>
+<tr><td>134340-Pluto+D<td>-<td>
+<tr><td>134568-1999RH215<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>134860-2000OJ67<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>134860-2000OJ67+B<td>-<td>
+<tr><td>135024-2001KO76<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>135182-2001QT322<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>135571-2002GG32<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>135742-2002PB171<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>136108-Haumea<td>.<td>
+<a href="mbossRef.bib.html#For+13">For+13</a>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lac09">Lac09</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#PA+09">PA+09</a>
+<a href="mbossRef.bib.html#Pei+12">Pei+12</a>
+<a href="mbossRef.bib.html#Rab+08">Rab+08</a>
+<a href="mbossRef.bib.html#Tru+07">Tru+07</a>
+<tr><td>136120-2003LG7<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>136199-Eris<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<tr><td>136204-2003WL7<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>136472-Makemake<td>.<td>
+<a href="mbossRef.bib.html#Br+07">Br+07</a>
+<a href="mbossRef.bib.html#Lel+13">Lel+13</a>
+<a href="mbossRef.bib.html#MPC">MPC</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>137294-1999RE215<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>137295-1999RB216<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>138537-2000OK67<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>143685-2003SS317<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>143707-2003UY117<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>143751-2003US292<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>144897-2004UX10<td>.<td>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>145451-2005RM43<td>.<td>
+<a href="mbossRef.bib.html#Rab+08">Rab+08</a>
+<tr><td>145452-2005RN43<td>.<td>
+<a href="mbossRef.bib.html#Vil+12">Vil+12</a>
+<tr><td>145453-2005RR43<td>.<td>
+<a href="mbossRef.bib.html#PA+07">PA+07</a>
+<a href="mbossRef.bib.html#Rab+08">Rab+08</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>145480-2005TB190<td>.<td>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>145486-2005UJ438<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>148209-2000CR105<td>-<td>
+<tr><td>148780-Altjira<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>148780-Altjira+B<td>-<td>
+<tr><td>148975-2001XA255<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>149349-2002VA131<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>149560-2003QZ91<td>-<td>
+<tr><td>150642-2001CZ31<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>160147-2001KN76<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>160427-2005RL43<td>-<td>
+<tr><td>163135-2002CT22<td>-<td>
+<tr><td>163216-2002EN68<td>-<td>
+<tr><td>168700-2000GE147<td>-<td>
+<tr><td>168703-2000GP183<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>174567-Varda<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>175113-2004PF115<td>.<td>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>181708-1993FW<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>181855-1998WT31<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<tr><td>181867-1999CV118<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>181871-1999CO153<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>181874-1999HW11<td>-<td>
+<tr><td>181902-1999RD215<td>-<td>
+<tr><td>182222-2000YU1<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>182294-2001KU76<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>182397-2001QW297<td>-<td>
+<tr><td>182933-2002GZ31<td>-<td>
+<tr><td>182934-2002GJ32<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>183964-2004DJ71<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>192388-1996RD29<td>-<td>
+<tr><td>192929-2000AT44<td>-<td>
+<tr><td>202421-2005UQ513<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>208996-2003AZ84<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<a href="mbossRef.bib.html#Rab+08">Rab+08</a>
+<tr><td>225088-Gonggong<td>.<td>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>229762-2007UK126<td>.<td>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>230965-2004XA192<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>248835-2006SX368<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>250112-2002KY14<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>275809-2001QY297<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>275809-2001QY297+B<td>-<td>
+<tr><td>278361-2007JJ43<td>-<td>
+<tr><td>281371-2008FC76<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>303775-2005QU182<td>.<td>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>307251-2002KW14<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>307261-2002MS4<td>.<td>
+<a href="mbossRef.bib.html#Vil+12">Vil+12</a>
+<tr><td>307463-2002VU130<td>.<td>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>307616-2003QW90<td>-<td>
+<tr><td>307982-2004PG115<td>-<td>
+<tr><td>308193-2005CB79<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>308933-2006SQ372<td>-<td>
+<tr><td>309139-2006XQ51<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>309239-2007RW10<td>.<td>
+<a href="mbossRef.bib.html#dlF12">dlF12</a>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>309737-2008SJ236<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>309741-2008UZ6<td>-<td>
+<tr><td>310071-2010KR59<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>315898-2008QD4<td>-<td>
+<tr><td>316431-2010TH167<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>328884-2010LJ109<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>330759-2008SO218<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>332685-2009HH36<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>336756-2010NV1<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>341275-2007RG283<td>-<td>
+<tr><td>341520-Mors-Somn<td>-<td>
+<tr><td>341520-Mors-Somn+A<td>-<td>
+<tr><td>341520-Mors-Somn+B<td>-<td>
+<tr><td>342842-2008YB3<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<a href="mbossRef.bib.html#She10">She10</a>
+<tr><td>346889-Rhiphonos<td>-<td>
+<tr><td>349933-2009YF7<td>-<td>
+<tr><td>382004-2010RM64<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>385185-1993RO<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>385191-1997RT5<td>-<td>
+<tr><td>385194-1998KG62<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>385199-1999OE4<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>385437-2003GH55<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>385446-Manwe<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>385446-Manwe+B<td>-<td>
+<tr><td>385527-2004OK14<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>385571-Otrera<td>-<td>
+<tr><td>385607-2005EO297<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<a href="mbossRef.bib.html#S10">S10</a>
+<a href="mbossRef.bib.html#She10">She10</a>
+<tr><td>385695-2005TO74<td>-<td>
+<tr><td>413666-2005VJ119<td>.<td>
+<a href="mbossRef.bib.html#Bau+13">Bau+13</a>
+<tr><td>416400-2003UZ117<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<tr><td>418993-2009MS9<td>-<td>
+<tr><td>427507-2002DH5<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>427581-2003QB92<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>444030-2004NT33<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>444745-2007JF43<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>445473-2010VZ98<td>-<td>
+<tr><td>447178-2005RO43<td>.<td>
+<a href="mbossRef.bib.html#Duf+14">Duf+14</a>
+<tr><td>449097-2012UT68<td>-<td>
+<tr><td>455171-1999OM4<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>455502-2003UZ413<td>-<td>
+<tr><td>459865-2013XZ8<td>-<td>
+<tr><td>459971-2014ON6<td>-<td>
+<tr><td>463368-2012VU85<td>-<td>
+<tr><td>463663-2014HY123<td>-<td>
+<tr><td>469306-1999CD158<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<tr><td>469333-2000PE30<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>469362-2001KB77<td>-<td>
+<tr><td>469372-2001QF298<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>469420-2001XP254<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>469438-2002GV31<td>.<td>
+<a href="mbossRef.bib.html#Vil+12">Vil+12</a>
+<tr><td>469505-2003FE128<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>469514-2003QA91<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>469615-2004PT107<td>.<td>
+<a href="mbossRef.bib.html#RB07">RB07</a>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>469705-2005EF298<td>.<td>
+<a href="mbossRef.bib.html#Vil+12">Vil+12</a>
+<tr><td>469708-2005GE187<td>.<td>
+<a href="mbossRef.bib.html#SNO+10">SNO+10</a>
+<tr><td>469750-2005PU21<td>-<td>
+<tr><td>469987-2006HJ123<td>.<td>
+<a href="mbossRef.bib.html#Mom+12">Mom+12</a>
+<tr><td>470308-2007JH43<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>470309-2007JK43<td>-<td>
+<tr><td>470316-2007OC10<td>.<td>
+<a href="mbossRef.bib.html#SaS+12">SaS+12</a>
+<tr><td>470599-2008OG19<td>-<td>
+<tr><td>471143-Dziewanna<td>-<td>
+<tr><td>471339-2011ON45<td>-<td>
+<tr><td>474640-2004VN112<td>-<td>
+<tr><td>506479-2003HB57<td>-<td>
+<tr><td>508770-1995WY2<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>508788-2000CQ114<td>-<td>
+<tr><td>508788-2000CQ114+B<td>-<td>
+<tr><td>523588-2000CN105<td>-<td>
+<tr><td>523591-2001QD298<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>523597-2002QX47<td>-<td>
+<tr><td>523620-2007RH283<td>-<td>
+<tr><td>523622-2007TG422<td>-<td>
+<tr><td>523676-2013UL10<td>-<td>
+<tr><td>523785-2015CM3<td>-<td>
+<tr><td>523794<td>-<td>
+<tr><td>523899-1997CV29<td>-<td>
+<tr><td>523955-1998UU43<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>523965-1998XY95<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>523983-1999RY214<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>524049-2000CQ105<td>-<td>
+<tr><td>524217-2001RZ143<td>.<td>
+<a href="mbossRef.bib.html#Vil+12">Vil+12</a>
+<tr><td>524365-2001XQ254<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>524366-2001XR254<td>.<td>
+<a href="mbossRef.bib.html#Vil+14">Vil+14</a>
+<tr><td>524366-2001XR254+B<td>-<td>
+<tr><td>524460-2002GF32<td>.<td>
+<a href="mbossRef.bib.html#Ful+08">Ful+08</a>
+<tr><td>524834-2003YL179<td>-<td>
+<tr><td>525462-2005EO304<td>-<td>
+<tr><td>525462-2005EO304+B<td>-<td>
+<tr><td>525815-2005SD278<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>525816-2005SF278<td>.<td>
+<a href="mbossRef.bib.html#MPC08">MPC08</a>
+<tr><td>527328-2007TK422<td>-<td>
+<tr><td>527443-2007UM126<td>-<td>
+<tr><td>527603-2007VJ305<td>-<td>
+<tr><td>527604<td>-<td>
+<tr><td>528219-2008KV42<td>.<td>
+<a href="mbossRef.bib.html#S10">S10</a>
+<a href="mbossRef.bib.html#She10">She10</a>
+<tr><td>530664<td>-<td>
+<tr><td>530930<td>-<td>
+</table>
+<!---......................................................................--->
+<!---===== FOOTER  ====--->
+
+</td>
+</tr>
+
+<tr>
+<td class="menu" align="center"><a rel="license" href="http://creativecommons.org/licenses/by/3.0/">
+<img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by/3.0/88x31.png"></a>
+
+<td>
+<b>Copyright:</b> You may use the content of these pages, including in
+publications of any type, provided you make reference to the original
+paper  
+<br><i>Hainaut, Boehnhardt & Protopapa (2012) A&A 546, A115</i>
+[<a href="http://adsabs.harvard.edu/abs/2012A%26A...546A.115H">ADS</a>
+| <a href="hainaut2012.bib">BibTeX</a> 
+| <a href="http://dx.doi.org/10.1051/0004-6361/201219566">DOI</a> 
+| <a href="http://arxiv.org/abs/1209.1896">arXiv</a>
+| <a href="xxx">ADS</a>
+] 
+and/or point to the online version at http://ohainaut.github.io/MBOSS ,
+following the  <a rel="license" href="http://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported License</a>.
+
+<tr><td class="menu">
+
+<td>
+[ 
+<a href="mailto:ohainaut@eso.org">Feedback</a>
+|
+<a href="http://ohainaut.github.io">O.R. Hainaut</a>
+|
+<a href="XXX">H. Boehnhardt</a>
+|
+<a href="XXX">S. Protopapa</a>
+|
+<a href="http://www.eso.org">ESO</a>
+]
+
+  
+  
+
+</table>
+</table>
+</table>
+
+<!---- Google Analytics ---->
+
+
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-15416982-1");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+
+
+
+</body>
+</html>
